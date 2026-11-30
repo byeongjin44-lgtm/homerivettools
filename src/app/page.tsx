@@ -1,12 +1,18 @@
+import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { JsonLd } from "@/components/JsonLd";
 import { ToolCard } from "@/components/ToolCard";
 import { pageMetadata } from "@/lib/page-metadata";
+import { blogPath, getAllPosts } from "@/lib/blog";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL, TOOLS, TOOL_GROUPS } from "@/lib/site-config";
 
 export const metadata = pageMetadata({ title: SITE_TITLE, description: SITE_DESCRIPTION, path: "/" });
 
+/** How many of the newest guides the homepage links to. */
+const HOME_GUIDE_COUNT = 6;
+
 export default function Home() {
+  const guides = getAllPosts().slice(0, HOME_GUIDE_COUNT);
   return (
     <Container className="flex flex-1 flex-col gap-10 py-12">
       <JsonLd
@@ -40,6 +46,31 @@ export default function Home() {
           </div>
         </section>
       ))}
+      {guides.length > 0 && (
+        <section aria-labelledby="home-guides" className="flex flex-col gap-4">
+          <h2
+            id="home-guides"
+            className="text-sm font-semibold tracking-wide text-zinc-500 uppercase dark:text-zinc-400"
+          >
+            Guides
+          </h2>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {guides.map((post) => (
+              <li key={post.slug}>
+                <Link
+                  href={blogPath(post.slug)}
+                  className="block rounded-lg border border-zinc-200 bg-white p-4 text-sm font-medium text-zinc-900 hover:border-zinc-900 hover:underline dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-50 dark:hover:border-zinc-50"
+                >
+                  {post.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <Link href="/blog" className="text-sm font-medium text-zinc-900 underline dark:text-zinc-50">
+            All guides
+          </Link>
+        </section>
+      )}
     </Container>
   );
 }

@@ -15,7 +15,34 @@ export type QuickTable = {
   rows: { label: string; input: Record<string, number | string> }[];
   /** Result row keys (from the registry) shown as columns, in order. */
   columns: string[];
+  /** Optional column headers, same order as `columns`. Defaults to each result's unit. */
+  columnLabels?: string[];
 };
+
+/** Id of the table section on every calculator page (old size-only posts redirect near it). */
+export const QUICK_TABLE_ID = "common-sizes";
+
+/**
+ * The cells of a quick-reference table, computed with the calculator code (never typed by hand).
+ * Used by the page and by the tests, so what is shown is what is tested.
+ */
+export function quickTableCells(slug: string, table: QuickTable) {
+  const runs = table.rows.map((r) => ({ label: r.label, results: runCalculator(slug, r.input) }));
+  const pick = (results: ReturnType<typeof runCalculator>, key: string) => {
+    const found = results.find((x) => x.key === key);
+    if (!found) throw new Error(`${slug} has no result "${key}"`);
+    return found;
+  };
+  const headers = table.columns.map((key, i) => table.columnLabels?.[i] ?? pick(runs[0].results, key).unit);
+  const rows = runs.map((run) => ({
+    label: run.label,
+    cells: table.columns.map((key) => {
+      const r = pick(run.results, key);
+      return { key, value: r.value, text: formatNumber(r.value, r.digits) };
+    }),
+  }));
+  return { headers, rows };
+}
 
 /** The headline number of a calculator run, formatted as on the page (used in FAQ answers). */
 function result(slug: string, input: Record<string, number | string>, key: string): string {
@@ -35,6 +62,32 @@ const rect = (lengthFt: number, widthFt: number) => ({
 const pad = (lengthFt: number, widthFt: number, depthIn: number) => ({
   label: `${lengthFt} × ${widthFt} ft, ${depthIn} in deep`,
   input: { lengthFt, widthFt, depthIn },
+});
+/** A room with 8 ft walls, one door and one window (paint and wallpaper tables). */
+const room = (lengthFt: number, widthFt: number, extra: Record<string, number> = {}) => ({
+  label: `${lengthFt} × ${widthFt} ft room`,
+  input: { lengthFt, widthFt, heightFt: 8, doors: 1, windows: 1, ...extra },
+});
+const slab = (lengthFt: number, widthFt: number, thicknessIn: number) => ({
+  label: `${lengthFt} × ${widthFt} ft, ${thicknessIn} in thick`,
+  input: { lengthFt, widthFt, thicknessIn, bagLb: "80" },
+});
+const floor = (lengthFt: number, widthFt: number, extra: Record<string, number | string> = {}) => ({
+  label: `${lengthFt} × ${widthFt} ft`,
+  input: { lengthFt, widthFt, ...extra },
+});
+const bed = (lengthFt: number, widthFt: number, depthIn: number) => ({
+  label: `${lengthFt} × ${widthFt} ft, ${depthIn} in deep`,
+  input: { lengthFt, widthFt, depthIn, bagCuFt: "2" },
+});
+/** Deck boards run along the length; the board length is the one that fits it best. */
+const deck = (deckLengthFt: number, deckWidthFt: number, boardLengthFt: string) => ({
+  label: `${deckWidthFt} × ${deckLengthFt} ft deck, ${boardLengthFt} ft boards`,
+  input: { deckLengthFt, deckWidthFt, boardLengthFt },
+});
+const rValue = (targetR: number, rPerInch: number, material: string) => ({
+  label: `R-${targetR}, ${material} (R-${rPerInch} per inch)`,
+  input: { areaSqFt: 1000, targetR, rPerInch },
 });
 
 export type CalculatorContent = {
@@ -69,6 +122,14 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
         a: "Paint is sold in whole cans, and buying the same batch at once keeps the color consistent. A partly used gallon is better than a second trip.",
       },
     ],
+    quickTable: {
+      heading: "Paint for common room sizes",
+      intro: "Walls only, 8 ft high, one door and one window deducted, two coats at 350 sq ft per gallon. Use the calculator above for your own room and the coverage on your can.",
+      rowHeader: "Room",
+      rows: [room(10, 10), room(10, 12), room(12, 12), room(12, 14), room(12, 15), room(14, 16), room(16, 20)],
+      columns: ["paintableSqFt", "gallons"],
+      columnLabels: ["Wall area (sq ft)", "Gallons (2 coats)"],
+    },
   },
   "concrete-calculator": {
     howItWorks: [
@@ -93,6 +154,14 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
       },
     ],
     scope: "Material quantity only — not reinforcement or slab design.",
+    quickTable: {
+      heading: "Concrete for common slab sizes",
+      intro: "Bag counts use 80 lb bags (0.60 cu ft each) with no extra added. Use the calculator above for other bag sizes or to add a margin.",
+      rowHeader: "Size and thickness",
+      rows: [slab(4, 4, 4), slab(8, 10, 4), slab(10, 10, 4), slab(10, 10, 6), slab(12, 12, 4), slab(10, 20, 4), slab(20, 20, 4)],
+      columns: ["cuYd", "bags"],
+      columnLabels: ["Cubic yards", "80 lb bags"],
+    },
   },
   "tile-calculator": {
     howItWorks: [
@@ -115,6 +184,14 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
         a: "Yes — enter the wall's width and height instead of the floor's length and width.",
       },
     ],
+    quickTable: {
+      heading: "Tile for common floor sizes",
+      intro: "Includes the default 10% extra for cuts. Divide the tile needed by the coverage printed on your box, or enter it in the calculator above to get boxes.",
+      rowHeader: "Floor size",
+      rows: [floor(5, 8), floor(6, 8), floor(8, 10), floor(10, 10), floor(10, 12), floor(12, 12), floor(12, 14)],
+      columns: ["areaSqFt", "neededSqFt"],
+      columnLabels: ["Floor area (sq ft)", "Tile to buy (sq ft)"],
+    },
   },
   "flooring-calculator": {
     howItWorks: [
@@ -133,6 +210,14 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
         a: "Diagonal layouts create a cut at every wall, so more boards are trimmed. That is why the recommended extra rises to 10–15%.",
       },
     ],
+    quickTable: {
+      heading: "Flooring for common room sizes",
+      intro: "Straight layout with the default 7% extra. Box counts assume 20 sq ft per box — enter the coverage printed on your box in the calculator above.",
+      rowHeader: "Room size",
+      rows: [floor(10, 10), floor(10, 12), floor(12, 12), floor(12, 14), floor(12, 15), floor(14, 16), floor(15, 20)],
+      columns: ["areaSqFt", "neededSqFt", "boxes"],
+      columnLabels: ["Floor area (sq ft)", "Flooring to buy (sq ft)", "Boxes (20 sq ft)"],
+    },
   },
   "mulch-calculator": {
     howItWorks: [
@@ -151,6 +236,14 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
         a: "Enter the finished depth you want after spreading. For the right depth for your plants, check your local extension service.",
       },
     ],
+    quickTable: {
+      heading: "Mulch and soil for common bed sizes",
+      intro: "Bag counts use 2 cu ft bags. A 4 × 8 ft raised bed filled 12 in deep is shown for soil. Use the calculator above for other bag sizes.",
+      rowHeader: "Bed size and depth",
+      rows: [bed(4, 8, 12), bed(10, 10, 2), bed(10, 10, 3), bed(10, 20, 2), bed(10, 20, 3), bed(20, 20, 3), bed(20, 50, 3)],
+      columns: ["cuYd", "bags"],
+      columnLabels: ["Cubic yards", "2 cu ft bags"],
+    },
   },
   "square-footage-calculator": {
     howItWorks: [
@@ -211,6 +304,14 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
         a: "It is printed on the label or product page, usually in inches. Use 0 for a plain or random-match paper.",
       },
     ],
+    quickTable: {
+      heading: "Wallpaper for common room sizes",
+      intro: "Walls 8 ft high, one door and one window deducted, plain or random-match paper (no pattern repeat). A pattern repeat needs more rolls — enter it in the calculator above.",
+      rowHeader: "Room",
+      rows: [room(8, 10, { repeatIn: 0 }), room(10, 10, { repeatIn: 0 }), room(10, 12, { repeatIn: 0 }), room(12, 12, { repeatIn: 0 }), room(12, 15, { repeatIn: 0 }), room(14, 16, { repeatIn: 0 })],
+      columns: ["netSqFt", "doubleRolls"],
+      columnLabels: ["Wall area (sq ft)", "Double rolls"],
+    },
   },
   "gravel-calculator": {
     howItWorks: [
@@ -282,6 +383,14 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
       },
     ],
     scope: "Surface boards only — not the deck frame or its supports.",
+    quickTable: {
+      heading: "Deck boards for common deck sizes",
+      intro: "Surface boards only, 5.5 in actual board width, 3/16 in gaps and no extra boards added. Use the calculator above for your board width and length.",
+      rowHeader: "Deck size",
+      rows: [deck(10, 10, "10"), deck(12, 10, "12"), deck(12, 12, "12"), deck(16, 12, "16"), deck(16, 16, "16"), deck(20, 12, "20"), deck(20, 16, "20")],
+      columns: ["rows", "boards"],
+      columnLabels: ["Rows", "Boards"],
+    },
   },
   "insulation-calculator": {
     howItWorks: [
@@ -299,5 +408,13 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
         a: "Density, material and installation all change it. Loose-fill settles over time and batts lose R-value when compressed.",
       },
     ],
+    quickTable: {
+      heading: "Thickness for common R-value targets",
+      intro: "Thickness = target R-value ÷ R-value per inch. The per-inch figures are examples from the range below; use the figure on your product label, and the coverage on its package to get packages.",
+      rowHeader: "Target and material",
+      rows: [rValue(13, 3.7, "fiberglass batts"), rValue(19, 3.2, "fiberglass batts"), rValue(30, 2.5, "loose-fill"), rValue(38, 2.5, "loose-fill"), rValue(49, 2.5, "loose-fill"), rValue(15, 5, "XPS board")],
+      columns: ["thicknessIn"],
+      columnLabels: ["Thickness (in)"],
+    },
   },
 };

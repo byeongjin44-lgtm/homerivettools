@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ADSENSE_CLIENT, SITE_DESCRIPTION, SITE_URL, TOOLS, TOOL_CATEGORIES, adsTxt } from "@/lib/site-config";
 import { CALCULATORS, runCalculator } from "@/lib/calc/registry";
-import { CALCULATOR_CONTENT } from "@/lib/calculator-content";
+import { CALCULATOR_CONTENT, quickTableCells } from "@/lib/calculator-content";
 import { findForbiddenTopics } from "@/lib/content-policy";
 import { ogImageKey, ogImagePath } from "@/lib/og";
 import { pageMetadata } from "@/lib/page-metadata";
@@ -52,7 +52,9 @@ describe("site", () => {
 
   it("keeps calculator page text within the content policy", () => {
     for (const [slug, c] of Object.entries(CALCULATOR_CONTENT)) {
-      const table = c.quickTable ? [c.quickTable.heading, c.quickTable.intro, ...c.quickTable.rows.map((r) => r.label)] : [];
+      const table = c.quickTable
+        ? [c.quickTable.heading, c.quickTable.intro, ...c.quickTable.rows.map((r) => r.label), ...(c.quickTable.columnLabels ?? [])]
+        : [];
       const text = [...c.howItWorks, ...c.tips, ...c.faq.flatMap((f) => [f.q, f.a]), c.scope ?? "", ...table].join("\n");
       expect(findForbiddenTopics(text), slug).toEqual([]);
     }
@@ -60,6 +62,63 @@ describe("site", () => {
 });
 
 describe("quick-reference tables", () => {
+  it("exist on every calculator page", () => {
+    for (const t of TOOLS) expect(CALCULATOR_CONTENT[t.slug].quickTable, t.slug).toBeDefined();
+  });
+
+  it("show exactly what the calculator code returns for each row", () => {
+    for (const [slug, c] of Object.entries(CALCULATOR_CONTENT)) {
+      if (!c.quickTable) continue;
+      const { headers, rows } = quickTableCells(slug, c.quickTable);
+      expect(headers).toHaveLength(c.quickTable.columns.length);
+      if (c.quickTable.columnLabels) expect(c.quickTable.columnLabels).toHaveLength(c.quickTable.columns.length);
+      c.quickTable.rows.forEach((input, i) => {
+        const results = runCalculator(slug, input.input);
+        for (const cell of rows[i].cells) expect(cell.value, `${slug} ${input.label}`).toBe(results.find((r) => r.key === cell.key)!.value);
+      });
+    }
+  });
+
+  // Hand-worked from the formulas in the approved table, independent of the calculator code.
+  const cell = (slug: string, label: string, key: string) => {
+    const { rows } = quickTableCells(slug, CALCULATOR_CONTENT[slug].quickTable!);
+    const row = rows.find((r) => r.label === label);
+    if (!row) throw new Error(`${slug} has no row "${label}"`);
+    return row.cells.find((c) => c.key === key)!.text;
+  };
+
+  it("match hand-worked examples of the sizes the old size-only posts covered", () => {
+    // 12 × 12 × 4 in = 48 cu ft = 1.78 cu yd; 48 ÷ 0.60 = 80 bags of 80 lb.
+    expect(cell("concrete-calculator", "12 × 12 ft, 4 in thick", "bags")).toBe("80");
+    expect(cell("concrete-calculator", "12 × 12 ft, 4 in thick", "cuYd")).toBe("1.78");
+    // 4 × 4 × 4 in = 5.33 cu ft ÷ 0.60 = 8.9 → 9 bags.
+    expect(cell("concrete-calculator", "4 × 4 ft, 4 in thick", "bags")).toBe("9");
+    // 20 × 20 × 4 in = 133.3 cu ft = 4.94 cu yd.
+    expect(cell("concrete-calculator", "20 × 20 ft, 4 in thick", "cuYd")).toBe("4.94");
+    // (12 + 12) × 2 × 8 = 384 − 40 = 344 sq ft; × 2 coats ÷ 350 = 1.97 → 2 gallons.
+    expect(cell("paint-calculator", "12 × 12 ft room", "paintableSqFt")).toBe("344");
+    expect(cell("paint-calculator", "12 × 12 ft room", "gallons")).toBe("2");
+    // 5 × 8 = 40 sq ft + 10% = 44 sq ft.
+    expect(cell("tile-calculator", "5 × 8 ft", "neededSqFt")).toBe("44");
+    // 10 × 10 = 100 sq ft + 7% = 107 sq ft ÷ 20 = 5.35 → 6 boxes.
+    expect(cell("flooring-calculator", "10 × 10 ft", "neededSqFt")).toBe("107");
+    expect(cell("flooring-calculator", "10 × 10 ft", "boxes")).toBe("6");
+    // 4 × 8 × 12 in = 32 cu ft = 1.19 cu yd = 16 bags of 2 cu ft.
+    expect(cell("mulch-calculator", "4 × 8 ft, 12 in deep", "cuYd")).toBe("1.19");
+    expect(cell("mulch-calculator", "4 × 8 ft, 12 in deep", "bags")).toBe("16");
+    // 10 × 20 × 3 in = 600 ÷ 324 = 1.85 cu yd = 50 cu ft = 25 bags.
+    expect(cell("mulch-calculator", "10 × 20 ft, 3 in deep", "bags")).toBe("25");
+    // (10 + 12) × 2 × 8 = 352 − 40 = 312 sq ft ÷ 25 = 12.5 → 13 single → 7 double rolls.
+    expect(cell("wallpaper-calculator", "10 × 12 ft room", "doubleRolls")).toBe("7");
+    // 12 ft = 144 in ÷ (5.5 + 3/16) = 25.3 → 26 rows of one 16 ft board.
+    expect(cell("deck-board-calculator", "12 × 16 ft deck, 16 ft boards", "boards")).toBe("26");
+    // R-38 ÷ 2.5 per inch = 15.2 in.
+    expect(cell("insulation-calculator", "R-38, loose-fill (R-2.5 per inch)", "thicknessIn")).toBe("15.2");
+    // 20 × 20 × 4 in = 1,600 ÷ 324 = 4.94 cu yd × 1.4 = 6.91 tons.
+    expect(cell("gravel-calculator", "20 × 20 ft, 4 in deep", "tons")).toBe("6.91");
+    expect(cell("square-footage-calculator", "24 × 24 ft", "sqFt")).toBe("576");
+  });
+
   it("only use inputs and result columns the calculator code knows", () => {
     for (const [slug, c] of Object.entries(CALCULATOR_CONTENT)) {
       if (!c.quickTable) continue;

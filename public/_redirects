@@ -1,0 +1,19 @@
+# Cloudflare Pages redirects (https://developers.cloudflare.com/pages/configuration/redirects/).
+# 2026-11: size-only example posts were merged into the "Common sizes" table on each calculator page.
+# Checked by src/app/redirects.test.ts: every source is a removed post, every target exists.
+/blog/how-many-bags-concrete-12x12-slab /concrete-calculator 301
+/blog/how-many-bags-of-concrete-for-4x4-pad /concrete-calculator 301
+/blog/how-many-yards-of-concrete-for-20x20-patio /concrete-calculator 301
+/blog/how-much-concrete-for-8x10-shed-slab /concrete-calculator 301
+/blog/how-many-boxes-of-12x24-tile-10x10-floor /tile-calculator 301
+/blog/how-much-flooring-for-10x10-room /flooring-calculator 301
+/blog/how-much-mulch-for-100-square-feet /mulch-calculator 301
+/blog/how-much-mulch-for-10x20-bed /mulch-calculator 301
+/blog/how-much-paint-for-10x12-room /paint-calculator 301
+/blog/how-many-square-feet-is-12x60 /square-footage-calculator 301
+/blog/how-many-square-feet-is-24x24 /square-footage-calculator 301
+/blog/how-many-yards-of-gravel-for-20x20 /gravel-calculator 301
+/blog/how-much-gravel-for-garden-path-3x20 /gravel-calculator 301
+/blog/how-much-gravel-for-shed-base-12x12 /gravel-calculator 301
+/blog/how-much-pea-gravel-for-10x10-area /gravel-calculator 301
+/blog/how-much-blown-in-insulation-attic /blog/how-much-insulation-to-reach-r38 301
