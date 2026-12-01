@@ -86,6 +86,17 @@ export function ToolPageLayout({ tool }: { tool: ToolDefinition }) {
       <AdSlot id="tool-bottom" />
 
       <article className="flex max-w-3xl flex-col gap-6 text-sm leading-6 text-zinc-700 dark:text-zinc-300">
+        {content.measure && (
+          <section>
+            <h2 className={H2}>How to measure</h2>
+            <ol className="flex list-decimal flex-col gap-1 pl-5">
+              {content.measure.map((step) => (
+                <li key={step}>{step}</li>
+              ))}
+            </ol>
+          </section>
+        )}
+
         <section>
           <h2 className={H2}>How the calculation works</h2>
           <ol className="flex list-decimal flex-col gap-1 pl-5">

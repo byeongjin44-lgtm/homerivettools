@@ -55,7 +55,7 @@ describe("site", () => {
       const table = c.quickTable
         ? [c.quickTable.heading, c.quickTable.intro, ...c.quickTable.rows.map((r) => r.label), ...(c.quickTable.columnLabels ?? [])]
         : [];
-      const text = [...c.howItWorks, ...c.tips, ...c.faq.flatMap((f) => [f.q, f.a]), c.scope ?? "", ...table].join("\n");
+      const text = [...(c.measure ?? []), ...c.howItWorks, ...c.tips, ...c.faq.flatMap((f) => [f.q, f.a]), c.scope ?? "", ...table].join("\n");
       expect(findForbiddenTopics(text), slug).toEqual([]);
     }
   });
@@ -138,6 +138,33 @@ describe("quick-reference tables", () => {
     const gravel = CALCULATOR_CONTENT["gravel-calculator"].faq.find((f) => f.q.startsWith("How do I convert cubic yards"))!;
     expect(gravel.a).toContain("1 cubic yard is 1.4 tons");
     expect(gravel.a).toContain("10 cubic yards are 14 tons");
+  });
+
+  // 2026-12: added FAQ answers. Hand-worked here, independent of the calculator code.
+  it("match hand-worked numbers in the added FAQ answers", () => {
+    const faq = (slug: string, start: string) => CALCULATOR_CONTENT[slug].faq.find((f) => f.q.startsWith(start))!.a;
+    // 27 ÷ 0.5 = 54 bags; 27 ÷ 1 = 27 bags.
+    expect(faq("gravel-calculator", "How many bags")).toContain("0.5 cu ft bags that is 54 bags");
+    expect(faq("gravel-calculator", "How many bags")).toContain("1 cu ft bags 27 bags");
+    // π × 5² = 78.54 sq ft; × 3 in ÷ 324 = 0.73 cu yd; × 1.4 = 1.02 tons.
+    expect(faq("gravel-calculator", "How much gravel do I need for a round")).toContain("78.54 sq ft");
+    expect(faq("gravel-calculator", "How much gravel do I need for a round")).toContain("0.73 cu yd");
+    expect(faq("gravel-calculator", "How much gravel do I need for a round")).toContain("1.02 tons");
+    // π × 5² = 78.54; π × 10² = 314.16; ½ × 6 × 4 = 12.
+    expect(faq("square-footage-calculator", "What is the square footage of a circle")).toContain("78.54 sq ft");
+    expect(faq("square-footage-calculator", "What is the square footage of a circle")).toContain("314.16 sq ft");
+    expect(faq("square-footage-calculator", "How do I find the square footage of a triangle")).toContain("12 sq ft");
+    // 12 × 24 ÷ 144 = 2 sq ft; 5 × 8 × 1.1 = 44 sq ft ÷ 2 = 22 tiles.
+    expect(faq("tile-calculator", "How do I turn")).toContain("12 × 24 in tile 2 sq ft");
+    expect(faq("tile-calculator", "How do I turn")).toContain("44 sq ft");
+    expect(faq("tile-calculator", "How do I turn")).toContain("22 tiles");
+    expect(faq("tile-calculator", "How much extra tile")).toContain("10%");
+  });
+
+  it("give the three most-searched calculators measuring steps", () => {
+    for (const slug of ["gravel-calculator", "square-footage-calculator", "tile-calculator"]) {
+      expect(CALCULATOR_CONTENT[slug].measure?.length, slug).toBeGreaterThanOrEqual(4);
+    }
   });
 });
 

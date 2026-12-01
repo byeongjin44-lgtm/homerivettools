@@ -3,7 +3,7 @@
  * what `src/lib/calc/formulas.ts` does — the worked example on each page is computed live from
  * the registry, so it can never drift from the formula.
  */
-import { GRAVEL_TONS_PER_CU_YD } from "@/lib/calc/formulas";
+import { GRAVEL_TONS_PER_CU_YD, TILE_WASTE_PCT } from "@/lib/calc/formulas";
 import { formatNumber, runCalculator } from "@/lib/calc/registry";
 
 /** A quick-reference table. Every cell is computed from the calculator code at build time. */
@@ -51,6 +51,16 @@ function result(slug: string, input: Record<string, number | string>, key: strin
   return `${formatNumber(row.value, row.digits)} ${row.unit}`;
 }
 
+/** Gravel for any area in sq ft (the gravel calculator with the area as length × 1 ft). */
+const gravelFor = (areaSqFt: number, depthIn: number, key: "cuYd" | "tons") =>
+  result("gravel-calculator", { lengthFt: areaSqFt, widthFt: 1, depthIn }, key);
+/** Area of a circle by radius, from the square footage calculator. */
+const circleSqFt = (radiusFt: number) => runCalculator("square-footage-calculator", { shape: "circle", radiusFt })[0].value;
+/** Bags of a given volume in one cubic yard (27 cu ft), rounded up. */
+const bagsPerCuYd = (bagCuFt: number) => formatNumber(Math.ceil(27 / bagCuFt), 0);
+/** Area of one tile in sq ft from its size in inches. */
+const tileSqFt = (wIn: number, hIn: number) => formatNumber((wIn * hIn) / 144, 2);
+
 const tonsFor = (cuYd: number) => formatNumber(cuYd * GRAVEL_TONS_PER_CU_YD, 2);
 const cuYdFor = (tons: number) => formatNumber(tons / GRAVEL_TONS_PER_CU_YD, 2);
 const sqFtPerCuYdAt = (depthIn: number) => formatNumber(324 / depthIn, 0);
@@ -91,6 +101,8 @@ const rValue = (targetR: number, rPerInch: number, material: string) => ({
 });
 
 export type CalculatorContent = {
+  /** "How to measure" steps, shown before the explanation of the formula. */
+  measure?: string[];
   howItWorks: string[];
   tips: string[];
   faq: { q: string; a: string }[];
@@ -164,6 +176,13 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
     },
   },
   "tile-calculator": {
+    measure: [
+      "Measure only the surface that will be tiled. On a bathroom floor, leave out the footprint of the tub, shower base and any vanity or cabinet that sits on the floor.",
+      "For an L-shaped or irregular floor, split it into rectangles, find each area (the square footage calculator helps) and add them.",
+      "For walls, measure each wall's width and the height you will tile to, and add the walls together. Leave out windows and the tub opening.",
+      "Measure in feet and inches, then convert inches to feet by dividing by 12 (6 in = 0.5 ft).",
+      "Note the coverage per box printed on the box you plan to buy — it differs between tile sizes and brands.",
+    ],
     howItWorks: [
       "Floor area = length × width.",
       "Tile needed = floor area × 1.10, adding the 10% extra that Lowe's and Daltile recommend for cuts and breakage.",
@@ -182,6 +201,18 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
       {
         q: "Can I use this for wall tile?",
         a: "Yes — enter the wall's width and height instead of the floor's length and width.",
+      },
+      {
+        q: "How do I turn square feet into a number of tiles?",
+        a: `Divide the tile to buy by the area of one tile. One tile's area is its width × height in inches ÷ 144: a 12 × 12 in tile covers ${tileSqFt(12, 12)} sq ft, a 12 × 24 in tile ${tileSqFt(12, 24)} sq ft and a 6 × 24 in plank ${tileSqFt(6, 24)} sq ft. For a 5 × 8 ft floor the calculator gives ${result("tile-calculator", floor(5, 8).input, "neededSqFt")} with the extra included, which is ${formatNumber(Math.ceil(runCalculator("tile-calculator", floor(5, 8).input).find((r) => r.key === "neededSqFt")!.value / ((12 * 24) / 144)), 0)} tiles of 12 × 24 in.`,
+      },
+      {
+        q: "Do I subtract the vanity, tub or toilet?",
+        a: "Subtract fixtures that sit on the floor and will not have tile under them, such as a tub or a built-in vanity. Tile usually runs under a toilet, so keep that area in.",
+      },
+      {
+        q: "How much extra tile for a backsplash or shower wall?",
+        a: `The same ${TILE_WASTE_PCT}% default works for most straight layouts on walls. Small areas with many cuts around outlets, niches and corners can need more, so consider raising the extra in the calculator.`,
       },
     ],
     quickTable: {
@@ -246,6 +277,14 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
     },
   },
   "square-footage-calculator": {
+    measure: [
+      "Measure wall to wall at floor level with a tape measure, and write down both length and width.",
+      "Measure to the nearest inch and convert to feet by dividing the inches by 12 (10 ft 6 in = 10.5 ft).",
+      "For an L-shaped or irregular room, sketch it, split it into rectangles that do not overlap, and add the areas.",
+      "For a triangle, the height is measured at a right angle to the base, not along the sloping side.",
+      "For a circle, measure across the middle (the diameter) and halve it to get the radius.",
+      "Decide what you are measuring for: flooring usually includes closets, while paint or wallpaper needs wall area instead (use those calculators).",
+    ],
     howItWorks: [
       "Rectangle or square: length × width.",
       "Triangle: ½ × base × height.",
@@ -276,6 +315,18 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
       {
         q: "How do I find the square footage of an L-shaped room?",
         a: "Split the room into two rectangles that do not overlap, work out each one with length × width, and add the two areas together.",
+      },
+      {
+        q: "What is the square footage of a circle 10 ft across?",
+        a: `A circle 10 ft across has a 5 ft radius, so its area is π × 5² = ${result("square-footage-calculator", { shape: "circle", radiusFt: 5 }, "sqFt")}. A circle 20 ft across (10 ft radius) is ${result("square-footage-calculator", { shape: "circle", radiusFt: 10 }, "sqFt")}.`,
+      },
+      {
+        q: "How do I find the square footage of a triangle?",
+        a: `Multiply the base by the height and halve it. A triangle with a 6 ft base and 4 ft height is ${result("square-footage-calculator", { shape: "triangle", baseFt: 6, heightFt: 4 }, "sqFt")}.`,
+      },
+      {
+        q: "Should closets be included in a room's square footage?",
+        a: "For flooring and carpet, yes — measure each closet as its own rectangle and add it, because the floor continues into it. Leave out areas you will not cover, such as built-in cabinets.",
       },
     ],
     quickTable: {
@@ -314,6 +365,13 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
     },
   },
   "gravel-calculator": {
+    measure: [
+      "Measure the length and width of the area in feet. For a curved or irregular area, split it into rectangles, triangles or circles, find each area with the square footage calculator, and add them.",
+      "Decide the finished depth of the gravel layer in inches and measure it in several places — a small difference in depth changes the amount a lot.",
+      "For an edged path or bed, measure inside the edging.",
+      "Ask your supplier for the weight per cubic yard of the exact stone you are buying and enter it in the calculator. The default is a typical figure.",
+      "Check whether your supplier sells by the ton, by the cubic yard or in bags, and order in that unit.",
+    ],
     howItWorks: [
       "Area = length × width.",
       "Cubic yards = area × depth in inches ÷ 324.",
@@ -343,6 +401,18 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
       {
         q: "Should I order by the ton or by the yard?",
         a: "Either works — suppliers quote one or the other. The calculator gives both, so you can compare prices and order in the unit your supplier uses.",
+      },
+      {
+        q: "How many bags of gravel make a cubic yard?",
+        a: `A cubic yard is 27 cu ft. With 0.5 cu ft bags that is ${bagsPerCuYd(0.5)} bags, and with 1 cu ft bags ${bagsPerCuYd(1)} bags. Check the volume printed on the bag; for more than a cubic yard or so, bulk delivery is usually easier.`,
+      },
+      {
+        q: "How much gravel do I need for a round area?",
+        a: `Find the area first with π × radius². A circle 10 ft across is ${formatNumber(circleSqFt(5), 2)} sq ft; at 3 in deep that needs ${gravelFor(circleSqFt(5), 3, "cuYd")}, or ${gravelFor(circleSqFt(5), 3, "tons")} at the default weight.`,
+      },
+      {
+        q: "Why does my supplier's amount differ from the calculator?",
+        a: "Stone type, size and moisture change the weight of a cubic yard, and some suppliers round up to their minimum load. Enter your supplier's weight per cubic yard to match their figure.",
       },
     ],
     quickTable: {
