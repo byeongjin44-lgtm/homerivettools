@@ -1,0 +1,389 @@
+{
+  "slug": "paint-coverage-guide",
+  "title": "Paint Coverage Explained: Coats, Primer, Texture and Whole Gallons",
+  "description": "Why one room can need 2, 3 or 4 gallons: how coats, primer, wall texture, sheen and color changes shift paint coverage, with two room examples and a table.",
+  "published": "2026-11-02",
+  "updated": "2026-12-18",
+  "relatedTool": "paint-calculator",
+  "sources": [
+    {
+      "title": "Sherwin-Williams paint calculator and coverage FAQ",
+      "url": "https://www.sherwin-williams.com/en-us/color/color-tools/paint-calculator"
+    },
+    {
+      "title": "PaintCare: Buy the right amount of paint",
+      "url": "https://www.paintcare.org/buy-right/"
+    }
+  ],
+  "calculations": [
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 12,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 1
+      }
+    },
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "coats": 1
+      }
+    },
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "coats": 2
+      }
+    },
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "coats": 2,
+        "sqFtPerGallon": 400
+      }
+    },
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "coats": 2,
+        "sqFtPerGallon": 300
+      }
+    },
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "coats": 2,
+        "sqFtPerGallon": 250
+      }
+    },
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "coats": 2,
+        "sqFtPerGallon": 233
+      }
+    },
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "coats": 3
+      }
+    },
+    {
+      "calculator": "paint-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "coats": 1,
+        "sqFtPerGallon": 200
+      }
+    }
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Sherwin-Williams puts a gallon of wall paint at about 350 to 400 square feet, and PaintCare, the paint stewardship nonprofit, says most coverage rates fall between 300 and 400 square feet per gallon. That figure is for one coat on a surface that takes paint well. Everything else in this guide is about the things that pull your real coverage away from that number: a second or third coat, primer, wall texture, sheen and a big color change."
+    },
+    {
+      "type": "p",
+      "text": "The [Paint Calculator](/paint-calculator) uses 350 square feet per gallon as its default, the low end of the Sherwin-Williams range, so you are less likely to run short. You can replace it with the figure printed on your can. The calculator handles the arithmetic. This page covers the judgment calls it cannot make for you."
+    },
+    {
+      "type": "h2",
+      "text": "How the estimate is built"
+    },
+    {
+      "type": "p",
+      "text": "Every wall estimate follows the same five steps, whether you use the calculator or a pencil:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Find the wall area: (length + width) x 2 x wall height. That is the distance around the room times its height.",
+        "Subtract openings. The calculator takes 20 square feet off for each door and each window. That is a standard allowance, not a measurement, so an oversized patio door or picture window may differ.",
+        "Multiply the paintable area by the number of coats.",
+        "Divide by the coverage per gallon.",
+        "Round up to whole gallons."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The rounding step matters more than it looks. Paint is sold in whole cans, and a result of 2.13 gallons means three cans, not two. Running out halfway through a coat leaves a visible edge where the second batch starts, so the calculator never rounds down."
+    },
+    {
+      "type": "h2",
+      "text": "Example 1: a 12x12 bedroom, two coats"
+    },
+    {
+      "type": "p",
+      "text": "Take a 12 by 12 foot bedroom with 8 foot walls, one door and one window, painted with two coats at the default 350 square feet per gallon."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Wall area: (12 + 12) x 2 x 8 = 384 sq ft.",
+        "Openings: one door and one window at 20 sq ft each, so 40 sq ft comes off.",
+        "Paintable area: 344 sq ft.",
+        "Two coats: the 344 sq ft is painted twice, then divided by 350, which gives 1.97 gallons.",
+        "Gallons to buy: 2 gallons."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This room sits just under a two-gallon line. If your can lists lower coverage than 350, or the walls are textured, the same room can tip over into a third gallon. That is why the coverage figure on your own can is worth entering instead of the default."
+    },
+    {
+      "type": "h2",
+      "text": "Example 2: a 12x15 room, one coat versus two"
+    },
+    {
+      "type": "p",
+      "text": "Now a 12 by 15 foot room with 8 foot walls, one door and two windows. The wall area is 432 sq ft, the three openings take off 60 sq ft, and 372 sq ft is left to paint."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "One coat: 372 divided by 350 is 1.06 gallons, so you buy 2 gallons.",
+        "Two coats: the same 372 sq ft painted twice, divided by 350, is 2.13 gallons, so you buy 3 gallons."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice how the rounding plays out. One coat needs only slightly more than one gallon, yet you still buy two cans and finish with most of a gallon left. Planning for two coats from the start adds just one can, and it means you are not making a second trip, possibly with a different batch, when the first coat looks thin."
+    },
+    {
+      "type": "p",
+      "text": "When an exact figure lands only a little over a whole gallon, as the one-coat case does, it can be worth asking whether a quart would close the gap. Sherwin-Williams lists a quart at about 100 square feet. Whether that is enough depends on how your wall takes the paint, so a full gallon is the safer buy if you are unsure."
+    },
+    {
+      "type": "table",
+      "caption": "The same 12x15 room (372 sq ft of paintable wall) under different conditions",
+      "head": [
+        "Situation",
+        "Coverage entered",
+        "Coats",
+        "Exact gallons",
+        "Gallons to buy"
+      ],
+      "rows": [
+        [
+          "Smooth wall, top of the label range",
+          "400 sq ft/gal",
+          "2",
+          "1.86",
+          "2"
+        ],
+        [
+          "Calculator default",
+          "350 sq ft/gal",
+          "2",
+          "2.13",
+          "3"
+        ],
+        [
+          "Label lists 300",
+          "300 sq ft/gal",
+          "2",
+          "2.48",
+          "3"
+        ],
+        [
+          "Porous or patched surface, low coverage",
+          "250 sq ft/gal",
+          "2",
+          "2.98",
+          "3"
+        ],
+        [
+          "Rough texture, about 50% more paint",
+          "233 sq ft/gal",
+          "2",
+          "3.19",
+          "4"
+        ],
+        [
+          "Big color change, third coat",
+          "350 sq ft/gal",
+          "3",
+          "3.19",
+          "4"
+        ],
+        [
+          "Primer only, one coat",
+          "200 sq ft/gal",
+          "1",
+          "1.86",
+          "2"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The rough-texture row uses 233 square feet per gallon, which is 350 divided by 1.5, to imitate needing half again as much paint. Read the table as a range of outcomes for one room: two to four gallons of finish paint, plus primer if you need it, depending on conditions the calculator cannot see."
+    },
+    {
+      "type": "h2",
+      "text": "What actually changes coverage"
+    },
+    {
+      "type": "h3",
+      "text": "Texture"
+    },
+    {
+      "type": "p",
+      "text": "Textured walls have more surface than flat ones, so they take more paint. PaintCare says you may need up to 50 percent more paint for rough textures. Light orange-peel walls will be far below that. A heavy knockdown or stucco-like finish can approach it. If your walls are textured, enter a lower coverage figure rather than adding a can at random."
+    },
+    {
+      "type": "h3",
+      "text": "Sheen"
+    },
+    {
+      "type": "p",
+      "text": "PaintCare notes that as sheen goes down, coverage goes up: flat paint hides in fewer coats than semi-gloss or gloss. It gives the rule of thumb that a job taking two coats of flat paint typically takes three or more coats of semi-gloss or gloss. Keep that in mind for trim, doors and bathrooms where glossier finishes are common."
+    },
+    {
+      "type": "h3",
+      "text": "Color change"
+    },
+    {
+      "type": "p",
+      "text": "A similar color often covers in one or two coats. PaintCare says going from very dark to very light, or the reverse, may take three or even four coats, and that vibrant colors such as red, orange and purple can take more. A tinted primer helps: PaintCare suggests asking the store to tint primer toward the final color, and specifically mentions gray primer under red."
+    },
+    {
+      "type": "h3",
+      "text": "Primer and bare surfaces"
+    },
+    {
+      "type": "p",
+      "text": "New, unprimed drywall, plaster and bare wood soak up paint, so they need more coats than a surface that has already been primed or painted, according to PaintCare. Primer is usually less expensive than paint and seals the surface so the topcoat is not absorbed. It also covers less: Sherwin-Williams lists a gallon of primer at about 200 to 300 square feet. Estimate primer as its own line with its own coverage figure, as in the last row of the table."
+    },
+    {
+      "type": "h2",
+      "text": "When to plan for a second coat"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "You are changing to a much darker or much lighter color.",
+        "The old paint is faded, chalky or blotchy, so new paint will soak in unevenly.",
+        "You are painting bare drywall, patched spots or sanded areas.",
+        "You want an even finish with no thin patches when daylight hits the wall at an angle.",
+        "The label or the manufacturer says the product needs two coats for full hide."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you are not sure, paint a small test patch in an out-of-the-way spot, let it dry fully and look at it in daylight and lamplight. If the old color shows through, plan for the second coat before you buy."
+    },
+    {
+      "type": "h2",
+      "text": "Buy more when"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The exact figure is within a tenth or two of the next whole gallon. Small measuring errors or a thirsty wall will use up that margin.",
+        "The walls are textured, patched or newly hung drywall without primer.",
+        "You are making a dramatic color change or using a saturated red, orange or purple.",
+        "You are using a glossier sheen than the old paint.",
+        "The color is custom-tinted. A later can mixed on another day may not match exactly."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Budgeting for one coat and discovering you need two. The second coat is the most common reason for a mid-job store run.",
+        "Using the top of the label range as your coverage. Use the low end unless your walls are smooth and already painted a similar color.",
+        "Estimating primer at paint coverage. Primer covers less, so it needs its own calculation.",
+        "Forgetting to count openings. Each door and window you leave out adds 20 square feet to the estimate.",
+        "Mixing cans that were tinted at different times. Buy everything at once, and if you have several cans of one color, combine them in a larger bucket before you start so the color is uniform.",
+        "Rounding down to save a few dollars. Running short costs more in time than a spare can costs in money."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What a wall estimate leaves out"
+    },
+    {
+      "type": "p",
+      "text": "The calculator covers walls only. Ceilings are a separate surface, often painted with a different product, so measure the ceiling area and estimate it with that product's coverage. Trim, such as baseboards, door casings and window frames, usually takes a different sheen and needs its own estimate. If part of the room has taller walls, such as a vaulted section, split the room into parts, work out the paintable area of each part, add them and then divide by the coverage. For help measuring odd shapes, see [how to calculate square footage of a room](/blog/how-to-calculate-square-footage-of-a-room)."
+    },
+    {
+      "type": "h2",
+      "text": "FAQ"
+    },
+    {
+      "type": "h3",
+      "text": "Does primer count as one of my coats?"
+    },
+    {
+      "type": "p",
+      "text": "Not in the calculator. Primer is a separate product with its own coverage. A good primer can reduce the number of topcoats you need, but enter primer and paint as two separate estimates."
+    },
+    {
+      "type": "h3",
+      "text": "Should I buy all the paint at once?"
+    },
+    {
+      "type": "p",
+      "text": "Yes, if you can. Paint tinted in one batch matches itself. If you have to buy more later, take a can with you so the store can check the formula, and paint to a corner before switching cans."
+    },
+    {
+      "type": "h3",
+      "text": "Is one gallon enough for a small bedroom?"
+    },
+    {
+      "type": "p",
+      "text": "Sometimes, for one coat in a similar color. For two coats, even a 12 by 12 room with 8 foot walls, one door and one window needs 2 gallons at the default coverage. Run your own measurements in the [Paint Calculator](/paint-calculator)."
+    },
+    {
+      "type": "p",
+      "text": "Before you buy, read the coverage and recoat directions on the can or the manufacturer's data sheet and enter that coverage into the calculator. Products differ, and the label for the paint you are actually using is the number to trust."
+    }
+  ]
+}

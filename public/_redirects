@@ -1,5 +1,6 @@
 # Cloudflare Pages redirects (https://developers.cloudflare.com/pages/configuration/redirects/).
 # 2026-11: size-only example posts were merged into the "Common sizes" table on each calculator page.
+# 2026-12: overlapping guides were merged into one deeper guide per topic (paint, insulation, gravel, tile).
 # Checked by src/app/redirects.test.ts: every source is a removed post, every target exists.
 /blog/how-many-bags-concrete-12x12-slab /concrete-calculator 301
 /blog/how-many-bags-of-concrete-for-4x4-pad /concrete-calculator 301
@@ -16,4 +17,12 @@
 /blog/how-much-gravel-for-garden-path-3x20 /gravel-calculator 301
 /blog/how-much-gravel-for-shed-base-12x12 /gravel-calculator 301
 /blog/how-much-pea-gravel-for-10x10-area /gravel-calculator 301
-/blog/how-much-blown-in-insulation-attic /blog/how-much-insulation-to-reach-r38 301
+/blog/how-much-blown-in-insulation-attic /blog/insulation-r-value-guide 301
+/blog/how-much-paint-for-a-12x12-room /blog/paint-coverage-guide 301
+/blog/how-much-paint-for-two-coats /blog/paint-coverage-guide 301
+/blog/how-much-insulation-do-i-need-for-walls /blog/insulation-r-value-guide 301
+/blog/how-much-insulation-to-reach-r38 /blog/insulation-r-value-guide 301
+/blog/cubic-yards-to-tons-gravel /blog/gravel-cubic-yards-to-tons-guide 301
+/blog/how-much-gravel-for-driveway-12x50 /blog/gravel-cubic-yards-to-tons-guide 301
+/blog/how-much-overage-for-tile-cuts-and-waste /blog/tile-overage-guide 301
+/blog/how-much-tile-for-5x8-bathroom /blog/tile-overage-guide 301

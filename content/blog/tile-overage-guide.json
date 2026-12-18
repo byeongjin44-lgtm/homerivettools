@@ -1,0 +1,322 @@
+{
+  "slug": "tile-overage-guide",
+  "title": "Tile Overage in Practice: Cut Waste, Spare Boxes and How Box Size Changes the Math",
+  "description": "Cut allowance and spare tiles are two different extras. See how 10 to 25 percent plays out on a 5x8 bathroom and a 10x12 floor, and when to go higher.",
+  "published": "2026-11-05",
+  "updated": "2026-12-18",
+  "relatedTool": "tile-calculator",
+  "sources": [
+    {
+      "title": "Daltile tile & stone FAQs",
+      "url": "https://www.daltile.com/how-to/faqs"
+    },
+    {
+      "title": "Lowe's: How to calculate the correct footage when purchasing flooring",
+      "url": "https://pdf.lowes.com/productdocuments/3f70b1c9-8ab7-4125-a2e7-9a3d080d2861/08130541.pdf"
+    }
+  ],
+  "calculations": [
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 5,
+        "sqFtPerBox": 10,
+        "wastePct": 0
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 5,
+        "sqFtPerBox": 10,
+        "wastePct": 10
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 5,
+        "sqFtPerBox": 10,
+        "wastePct": 15
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 5,
+        "sqFtPerBox": 10,
+        "wastePct": 20
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 5,
+        "sqFtPerBox": 10,
+        "wastePct": 25
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 10,
+        "sqFtPerBox": 11,
+        "wastePct": 0
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 10,
+        "sqFtPerBox": 11,
+        "wastePct": 10
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 10,
+        "sqFtPerBox": 11,
+        "wastePct": 15
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 10,
+        "sqFtPerBox": 11,
+        "wastePct": 20
+      }
+    },
+    {
+      "calculator": "tile-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 10,
+        "sqFtPerBox": 11,
+        "wastePct": 25
+      }
+    }
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Tile overage covers two different needs, and it helps to keep them apart. The first is cut waste: pieces trimmed at walls, around the toilet and at doorways, plus tiles that chip or crack. The [Tile Calculator](/tile-calculator) starts at 10 percent for this, and you can raise it. The second is spare stock for future repairs. Daltile calls these spares attic stock and recommends buying approximately 10 percent more tile than you expect to need, so a broken tile years from now can be replaced from the same dye lot."
+    },
+    {
+      "type": "p",
+      "text": "How much those percentages cost you depends on something the percentage alone does not show: the size of the box. Tile is sold in whole boxes, so the rounding step can swallow a higher allowance on a small floor or add a full box on a larger one."
+    },
+    {
+      "type": "h2",
+      "text": "How the calculator gets to a box count"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Floor area: length times width, in square feet.",
+        "Add the allowance: floor area plus the percentage you choose.",
+        "Divide by the coverage per box printed on the carton.",
+        "Round up to the next whole box."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Apply the percentage to the area, not to the number of boxes. Adding 10 percent to a box count and then rounding can give a different and usually smaller answer."
+    },
+    {
+      "type": "h2",
+      "text": "Example 1: a 5x8 bathroom floor"
+    },
+    {
+      "type": "p",
+      "text": "An 8 by 5 foot bathroom floor is 40 sq ft. With boxes that cover 10 sq ft each:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "No allowance: 40 sq ft, which is 4 boxes, with nothing left for cuts.",
+        "10 percent: 44 sq ft, so 5 boxes.",
+        "15 percent: 46 sq ft, still 5 boxes.",
+        "20 percent: 48 sq ft, still 5 boxes."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On this floor, five boxes hold 50 sq ft of tile (5 x 10), so the rounding alone gives a quarter more tile than the floor area. Raising the allowance from 10 all the way to 25 percent does not change what you buy. That is common in small rooms: the deciding question is not the percentage but whether you want a sixth box on top for spares."
+    },
+    {
+      "type": "p",
+      "text": "Measure the full floor, including under the vanity and up to the tub, rather than only the part you can see. Tile normally runs under cabinets and to the edge of a tub, and the pieces cut to fit against them are exactly what the allowance is for. If the room is not a rectangle, split it into rectangles and add them, or use the [Square Footage Calculator](/square-footage-calculator)."
+    },
+    {
+      "type": "h2",
+      "text": "Example 2: a 10x12 floor"
+    },
+    {
+      "type": "p",
+      "text": "A 12 by 10 foot floor is 120 sq ft, with boxes covering 11 sq ft:"
+    },
+    {
+      "type": "table",
+      "caption": "How the allowance changes the order on two floors",
+      "head": [
+        "Allowance entered",
+        "5x8 bath, 10 sq ft boxes",
+        "10x12 floor, 11 sq ft boxes"
+      ],
+      "rows": [
+        [
+          "0%",
+          "40 sq ft, 4 boxes",
+          "120 sq ft, 11 boxes"
+        ],
+        [
+          "10% (calculator default)",
+          "44 sq ft, 5 boxes",
+          "132 sq ft, 12 boxes"
+        ],
+        [
+          "15%",
+          "46 sq ft, 5 boxes",
+          "138 sq ft, 13 boxes"
+        ],
+        [
+          "20%",
+          "48 sq ft, 5 boxes",
+          "144 sq ft, 14 boxes"
+        ],
+        [
+          "25%",
+          "50 sq ft, 5 boxes",
+          "150 sq ft, 14 boxes"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On the larger floor, each step up adds roughly one box, until 20 and 25 percent land on the same 14 boxes. The percentages in the table are example inputs to show the rounding, not published rules. Choose your allowance from your layout, then look at where the box count actually changes."
+    },
+    {
+      "type": "h2",
+      "text": "When a higher cut allowance makes sense"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Diagonal layouts. Every piece along the walls is cut at an angle, and the offcuts are hard to reuse. The same logic appears in flooring: a Lowe's hardwood flooring guide recommends 10 to 15 percent waste on a diagonal, because angled boards need larger cuts.",
+        "Large-format tile. Each cut wastes a bigger share of one tile, and there are fewer full tiles to work around problems.",
+        "Small rooms with many obstacles, such as a toilet, a tub, a vanity and a door all in a few square feet.",
+        "Patterned tile or layouts like herringbone, where pieces may be discarded to keep the pattern right.",
+        "A first tile job, where breakage and miscuts are more likely."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A plain rectangle laid straight with small, regular tiles is the case the 10 percent default is meant for."
+    },
+    {
+      "type": "h2",
+      "text": "Spare stock and dye lots"
+    },
+    {
+      "type": "p",
+      "text": "Daltile explains that attic stock lets you replace broken tiles or extend a tiled area with tile from the same dye lot and printing process, which can change slightly over the years. For natural stone it adds that material from a quarry today may differ from what was available six months ago, and that a stone may come from more than one quarry."
+    },
+    {
+      "type": "p",
+      "text": "In practice that means three habits. Buy all the tile for the room in one order. Check that the lot or batch number matches on every carton before you open any. And keep the leftovers: store them flat and dry, away from freezing, with the room, date and lot number written on the box."
+    },
+    {
+      "type": "h2",
+      "text": "Measuring tips that affect the count"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Measure wall to wall along both sides of the room in feet, and use the larger figure if the walls are not quite parallel.",
+        "Measure the floor as it will be after the old flooring comes up, not around furniture or fixtures that are staying in place temporarily.",
+        "Round each measurement up to the next half foot rather than down. The difference on a small floor is minor, but it never leaves you short.",
+        "Measure closets, alcoves and the strip inside a doorway separately and add them to the main area."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Buy more when"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The box count is right on the edge, with almost nothing left after rounding.",
+        "The tile may be discontinued or is a special order. A later match may be impossible.",
+        "The layout is diagonal, herringbone or large-format.",
+        "You want spares for repairs. Add them on top of the cut allowance, not instead of it.",
+        "You cannot easily get back to the store, or the store will not take back opened boxes. Ask about returns before relying on them."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Buying exactly the floor area. In Example 1 that is 4 boxes with nothing for cuts or breakage.",
+        "Using the coverage number from a different tile size or line. Read it off the carton you are buying.",
+        "Measuring only the open floor and leaving out alcoves, closets or the area under the vanity.",
+        "Treating cut waste and spares as the same extra, and ending up with neither.",
+        "Buying a few boxes now and the rest later, from a different lot.",
+        "Applying the percentage to boxes instead of area."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What this estimate does not include"
+    },
+    {
+      "type": "p",
+      "text": "The calculator covers floors. A tub surround or shower wall needs its own measurement. It does not count grout lines separately, and it does not estimate thinset, grout or trim pieces; check those products' own coverage. For laminate, hardwood or vinyl plank, use the [Flooring Calculator](/flooring-calculator), which has its own waste settings."
+    },
+    {
+      "type": "h2",
+      "text": "FAQ"
+    },
+    {
+      "type": "h3",
+      "text": "Is 10 percent extra enough?"
+    },
+    {
+      "type": "p",
+      "text": "For a straight layout in a simple room with regular tile, 10 percent is the calculator's starting point. Raise it for the situations listed above, then add spares if you want them."
+    },
+    {
+      "type": "h3",
+      "text": "Why did my box count not change when I raised the percentage?"
+    },
+    {
+      "type": "p",
+      "text": "Because rounding up to whole boxes already covered the extra area, as in the 5x8 example. The count changes only when the total crosses into another box."
+    },
+    {
+      "type": "h3",
+      "text": "What if my carton lists a different coverage?"
+    },
+    {
+      "type": "p",
+      "text": "Use the carton's number and rerun the [Tile Calculator](/tile-calculator). Box coverage varies by manufacturer, tile size and product line."
+    },
+    {
+      "type": "p",
+      "text": "Before you buy, check the coverage per box and the lot number printed on the box, and follow the manufacturer's guidance for the tile you choose."
+    }
+  ]
+}

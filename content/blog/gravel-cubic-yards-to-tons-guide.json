@@ -1,0 +1,262 @@
+{
+  "slug": "gravel-cubic-yards-to-tons-guide",
+  "title": "Gravel by Volume and Weight: Cubic Yards, Tons and Why Stone Type Changes the Order",
+  "description": "Cubic yards come from your measurements; tons depend on the stone. Two examples, a 12x50 driveway and a 20x10 patio area, plus a weight table and ordering tips.",
+  "published": "2026-11-06",
+  "updated": "2026-12-18",
+  "relatedTool": "gravel-calculator",
+  "sources": [
+    {
+      "title": "Mulch Pros: Material weight and coverage",
+      "url": "https://mulchpros.com/material-weight-and-coverage/"
+    },
+    {
+      "title": "NIST Guide to the SI, Appendix B.8: Factors for units listed alphabetically",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    }
+  ],
+  "calculations": [
+    {
+      "calculator": "gravel-calculator",
+      "input": {
+        "lengthFt": 20,
+        "widthFt": 10,
+        "depthIn": 4
+      }
+    },
+    {
+      "calculator": "gravel-calculator",
+      "input": {
+        "lengthFt": 50,
+        "widthFt": 12,
+        "depthIn": 4
+      }
+    },
+    {
+      "calculator": "gravel-calculator",
+      "input": {
+        "lengthFt": 50,
+        "widthFt": 12,
+        "depthIn": 4,
+        "tonsPerCuYd": 1.3
+      }
+    },
+    {
+      "calculator": "gravel-calculator",
+      "input": {
+        "lengthFt": 50,
+        "widthFt": 12,
+        "depthIn": 4,
+        "tonsPerCuYd": 1.35
+      }
+    },
+    {
+      "calculator": "gravel-calculator",
+      "input": {
+        "lengthFt": 50,
+        "widthFt": 12,
+        "depthIn": 4,
+        "tonsPerCuYd": 1.45
+      }
+    },
+    {
+      "calculator": "gravel-calculator",
+      "input": {
+        "lengthFt": 50,
+        "widthFt": 12,
+        "depthIn": 2
+      }
+    },
+    {
+      "calculator": "gravel-calculator",
+      "input": {
+        "lengthFt": 50,
+        "widthFt": 12,
+        "depthIn": 3
+      }
+    }
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Gravel has two sizes on every order: how much space it fills and how much it weighs. Volume comes straight from your measurements. Weight depends on the stone. To convert, multiply cubic yards by the weight of one cubic yard of that material in tons. The [Gravel & Sand Calculator](/gravel-calculator) uses 1.4 tons per cubic yard as a planning default, and you can change it. When your supplier gives you a figure for the exact product, their number wins."
+    },
+    {
+      "type": "h2",
+      "text": "The math in four steps"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Area: length times width, in feet.",
+        "Volume: area times depth. The depth goes in as inches, so divide by 12 to get cubic feet.",
+        "Cubic yards: divide cubic feet by 27, because a cubic yard is 3 by 3 by 3 feet. The shortcut is area in square feet times depth in inches, divided by 324, since one cubic yard spread one inch deep covers 324 square feet.",
+        "Tons: multiply cubic yards by the weight per cubic yard."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Only the last step involves an assumption about the stone. That is the step to check with your supplier."
+    },
+    {
+      "type": "h2",
+      "text": "Example 1: a 12x50 driveway area at 4 inches"
+    },
+    {
+      "type": "p",
+      "text": "A strip 50 feet long and 12 feet wide is 600 sq ft. Spread 4 inches deep, that is 200 cu ft, which is 7.41 cu yd. At the default 1.4 tons per cubic yard, the order is 10.37 tons."
+    },
+    {
+      "type": "p",
+      "text": "This guide covers material quantity only. It does not say how deep a driveway should be or how it should be built; that depends on the soil, the use and the plan you are working from. Enter the depth your plan or supplier gives you."
+    },
+    {
+      "type": "p",
+      "text": "If the plan calls for more than one layer of different stone, run each layer separately with its own depth and its own weight per cubic yard, then add the results. The same 600 sq ft at 2 inches is 3.7 cu yd, or 5.19 tons at the default; at 3 inches it is 5.56 cu yd, or 7.78 tons."
+    },
+    {
+      "type": "h2",
+      "text": "Example 2: a 20x10 area at 4 inches"
+    },
+    {
+      "type": "p",
+      "text": "A 20 by 10 foot area is 200 sq ft. At 4 inches deep that is 66.7 cu ft, which divides out to 2.47 cu yd, or 3.46 tons at 1.4 tons per cubic yard. If the yard sells by the cubic yard, 2.47 cu yd is the number to quote; ask how they round partial yards. If it sells by the ton, 3.46 tons is your starting point."
+    },
+    {
+      "type": "h2",
+      "text": "How much the stone type moves the tonnage"
+    },
+    {
+      "type": "p",
+      "text": "A cubic yard is a volume, so its weight depends on the rock, the size and shape of the pieces, and how much air sits between them. Mulch Pros, a Georgia landscape supplier, publishes the weights it loads at its own yard, measured on its scale. Its general figure for gravel and stone is about 2,600 to 2,800 lb per cubic yard, roughly 1.3 to 1.4 tons, and its table lists individual products like this:"
+    },
+    {
+      "type": "table",
+      "caption": "The 12x50 driveway area at 4 inches (7.41 cu yd) at weights from one supplier's scale table",
+      "head": [
+        "Material (Mulch Pros table)",
+        "Weight per cu yd",
+        "Tons for 7.41 cu yd"
+      ],
+      "rows": [
+        [
+          "River rock, mason sand, river sand",
+          "2,600 lb (1.3 tons)",
+          "9.63"
+        ],
+        [
+          "#57 stone, #5 stone, many of its washed gravels",
+          "2,700 lb (1.35 tons)",
+          "10"
+        ],
+        [
+          "#89 stone; pea gravel (pea pebbles); calculator default",
+          "2,800 lb (1.4 tons)",
+          "10.37"
+        ],
+        [
+          "Crush & run; M10 manufactured sand",
+          "2,900 lb (1.45 tons)",
+          "10.74"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The volume does not change at all across those rows; only the weight does. On this one driveway area, the spread from the lightest to the heaviest material is more than a ton. These are one yard's figures for its own products, not a national standard. Even within that one table, products sold as pea gravel appear at both 2,700 and 2,800 lb. Another quarry's #57 or crush and run can weigh differently, which is exactly why the supplier's number should replace the default."
+    },
+    {
+      "type": "h2",
+      "text": "Tons, short tons and tonnes"
+    },
+    {
+      "type": "p",
+      "text": "In the United States, a ton on a gravel ticket is normally a short ton of 2,000 lb. NIST lists a short ton as about 907 kilograms and a metric ton (tonne) as 1,000 kilograms, so a tonne is roughly 10 percent heavier. If you are comparing a price per tonne with one per ton, convert first. The calculator works in short tons."
+    },
+    {
+      "type": "h2",
+      "text": "Questions to ask the supplier"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "What is the weight per cubic yard for this exact product, and is that dry or as delivered? Moisture adds weight, and damp sand can bulk up so it takes more space than the same sand dry.",
+        "Do you sell by the ton or by the cubic yard?",
+        "What is the minimum load, and what does delivery cost? A second small delivery can cost more than a slightly larger first order.",
+        "Can the truck reach where the pile should go?",
+        "Will the delivery ticket show the weighed tonnage? Keep it so you can compare it with your estimate."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you plan to haul it yourself, check the payload figure on your vehicle's door sticker. Mulch Pros points out that a pickup bed holds more volume than many trucks can carry in weight, and that for most half-ton pickups and #57 stone the answer is about half a cubic yard per trip."
+    },
+    {
+      "type": "h2",
+      "text": "Buy more when"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Your depth is the finished, settled depth. Gravel settles and packs down after spreading, so a loose layer has to start deeper than the finished one. Decide which depth you measured and ask the supplier how much their material typically packs down.",
+        "The ground is uneven, so the real average depth will be more than the number you entered.",
+        "You are working from the default weight and the material is a dense crushed product with fines, like the crush and run in the table.",
+        "A short order would mean paying a second delivery fee."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Entering depth in feet instead of inches. The calculator expects inches, so 4 inches goes in as 4.",
+        "Using one tons-per-yard figure for every stone. The table above shows how much it moves.",
+        "Measuring only the main strip and forgetting edges, a turnaround or a parking pad.",
+        "Mixing up volume and weight when comparing quotes. Ask whether a price is per ton or per cubic yard.",
+        "Expecting the delivered weight to match the estimate to the pound. Loads vary; compare the ticket with your number."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bagged gravel and sand"
+    },
+    {
+      "type": "p",
+      "text": "Small jobs are often done with bags. Bagged stone usually lists a coverage at a stated depth on the bag, and that printed figure is more accurate for that product than any general table. For bulk mulch and soil, which are sold by volume because their weight swings with moisture, use the [Mulch & Soil Calculator](/mulch-calculator) instead."
+    },
+    {
+      "type": "h2",
+      "text": "FAQ"
+    },
+    {
+      "type": "h3",
+      "text": "Is a cubic yard of gravel always 1.4 tons?"
+    },
+    {
+      "type": "p",
+      "text": "No. It is the calculator's planning default. One supplier's table above runs from 1.3 to 1.45 tons for common products. Use the weight for the stone you are buying."
+    },
+    {
+      "type": "h3",
+      "text": "How do I convert cubic feet of gravel to tons?"
+    },
+    {
+      "type": "p",
+      "text": "Divide the cubic feet by 27 to get cubic yards, then multiply by the weight per cubic yard."
+    },
+    {
+      "type": "h3",
+      "text": "Can I use the same method for sand?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. Enter the sand's weight per cubic yard in the calculator, since sand often weighs differently from stone."
+    },
+    {
+      "type": "p",
+      "text": "Before ordering, check the weight per cubic yard on the supplier's product sheet, or the coverage printed on the bag for bagged material, and enter that figure in place of the default."
+    }
+  ]
+}

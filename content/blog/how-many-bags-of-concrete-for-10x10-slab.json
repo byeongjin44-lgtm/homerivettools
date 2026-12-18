@@ -1,8 +1,9 @@
 {
   "slug": "how-many-bags-of-concrete-for-10x10-slab",
-  "title": "How Many Bags of Concrete for a 10x10 Slab? 4-Inch Example",
-  "description": "A 10x10 slab 4 inches thick needs 33.33 cu ft of concrete, or 56 bags of 80 lb mix or 75 bags of 60 lb mix. Here is how the count is worked out.",
+  "title": "Bagged Concrete for a 10x10 Slab: 40, 60 and 80 lb Bags Compared",
+  "description": "A 4-inch 10x10 slab is 33.33 cu ft of concrete. See what that means in 40, 60 and 80 lb bags, how an uneven base adds bags, and when to price ready-mix.",
   "published": "2026-11-02",
+  "updated": "2026-12-18",
   "relatedTool": "concrete-calculator",
   "sources": [
     {
@@ -28,121 +29,219 @@
         "thicknessIn": 4,
         "bagLb": "60"
       }
+    },
+    {
+      "calculator": "concrete-calculator",
+      "input": {
+        "lengthFt": 10,
+        "widthFt": 10,
+        "thicknessIn": 4,
+        "bagLb": "40"
+      }
+    },
+    {
+      "calculator": "concrete-calculator",
+      "input": {
+        "lengthFt": 10,
+        "widthFt": 10,
+        "thicknessIn": 4,
+        "bagLb": "50"
+      }
+    },
+    {
+      "calculator": "concrete-calculator",
+      "input": {
+        "lengthFt": 10,
+        "widthFt": 10,
+        "thicknessIn": 4,
+        "bagLb": "90"
+      }
+    },
+    {
+      "calculator": "concrete-calculator",
+      "input": {
+        "lengthFt": 10,
+        "widthFt": 10,
+        "thicknessIn": 4,
+        "bagLb": "80",
+        "wastePct": 10
+      }
+    },
+    {
+      "calculator": "concrete-calculator",
+      "input": {
+        "lengthFt": 10,
+        "widthFt": 10,
+        "thicknessIn": 4.5,
+        "bagLb": "80"
+      }
     }
   ],
   "body": [
     {
       "type": "p",
-      "text": "A 10 ft by 10 ft slab 4 inches thick needs 56 bags of 80 lb concrete mix, or 75 bags of 60 lb mix. Those counts assume 0 percent extra for spillage, and the bag count is always rounded up to a whole bag."
+      "text": "A 10 by 10 ft slab poured 4 inches thick holds 33.33 cu ft of concrete, which is 1.23 cu yd. In bags, that is 56 bags of 80 lb mix or 75 bags of 60 lb mix, with no extra added. The [Concrete Calculator](/concrete-calculator) gives those counts in a second. What it cannot tell you is whether the ground under your forms will swallow more, whether you can realistically mix that many bags in one go, or whether a truck would make more sense. That is what this guide is for."
     },
     {
       "type": "p",
-      "text": "To get the count for your own slab, enter your measurements into the [Concrete Calculator](/concrete-calculator). It returns the bags to buy for the bag size you choose. The steps below show what the calculator does, so you can check the result by hand."
+      "text": "This guide is about material quantities only. It does not cover how thick a slab should be for a given use or how it should be reinforced; those are design questions for a qualified professional and your local authority."
     },
     {
       "type": "h2",
-      "text": "The worked example: 10 ft x 10 ft x 4 inches"
-    },
-    {
-      "type": "p",
-      "text": "This example uses a square slab 10 feet long and 10 feet wide, poured 4 inches thick. Those are the only inputs. The calculator works through four steps in order."
+      "text": "The volume, step by step"
     },
     {
       "type": "ol",
       "items": [
-        "Find the volume in cubic feet: length x width x thickness (in inches) / 12. That is 10 x 10 x 4 / 12, which gives 33.33 cu ft.",
-        "Convert cubic feet to cubic yards by dividing by 27. That gives 1.23 cu yd, the unit a ready-mix supplier usually quotes.",
-        "Divide the cubic feet by the volume of one bag. An 80 lb bag yields 0.60 cu ft, so 33.33 / 0.60 gives an exact count of 55.6 bags.",
-        "Round up to a whole bag. 55.6 becomes 56 bags."
+        "Multiply length by width by thickness in inches, then divide by 12 to get cubic feet: 10 x 10 x 4 / 12 = 33.33 cu ft.",
+        "Divide by 27 to get cubic yards, the unit ready-mix suppliers quote: 1.23 cu yd.",
+        "Divide the cubic feet by the yield of one bag and round up to a whole bag."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bag yield is not bag weight"
+    },
+    {
+      "type": "p",
+      "text": "Each bag size has its own yield, the volume of finished concrete it makes once mixed. Quikrete's data sheet for its Concrete Mix (No. 1101) lists approximate yields of 0.30 cu ft for a 40 lb bag, 0.375 cu ft for 50 lb, 0.45 cu ft for 60 lb, 0.60 cu ft for 80 lb and 0.675 cu ft for 90 lb, and notes that the 90 lb size has regional availability. Those are the figures the calculator uses."
+    },
+    {
+      "type": "table",
+      "caption": "Bags for a 10 x 10 ft slab, 4 in thick (33.33 cu ft), Quikrete Concrete Mix yields, no extra",
+      "head": [
+        "Bag size",
+        "Yield per bag",
+        "Exact count",
+        "Bags to buy",
+        "Total weight to haul"
+      ],
+      "rows": [
+        [
+          "40 lb",
+          "0.30 cu ft",
+          "111.1",
+          "112",
+          "4,480 lb"
+        ],
+        [
+          "50 lb",
+          "0.375 cu ft",
+          "88.9",
+          "89",
+          "4,450 lb"
+        ],
+        [
+          "60 lb",
+          "0.45 cu ft",
+          "74.1",
+          "75",
+          "4,500 lb"
+        ],
+        [
+          "80 lb",
+          "0.60 cu ft",
+          "55.6",
+          "56",
+          "4,480 lb"
+        ],
+        [
+          "90 lb",
+          "0.675 cu ft",
+          "49.4",
+          "50",
+          "4,500 lb"
+        ]
       ]
     },
     {
       "type": "p",
-      "text": "For 60 lb bags, the same 33.33 cu ft is divided by 0.45 cu ft per bag. That gives an exact count of 74.1 bags, which rounds up to 75 bags."
+      "text": "The last column is worth a second look. Whatever bag size you pick, you are moving roughly two and a quarter tons of dry mix for this slab. Smaller bags are easier to lift one at a time but mean twice as many trips from the car to the mixer. Larger bags mean fewer trips but heavier ones. The total does not change, so pick the size your back and your vehicle can handle, then check the yield on that exact product, because a high-strength, fast-setting or other specialty mix may not yield the same as the standard mix."
     },
     {
       "type": "h2",
-      "text": "Bag count for 80 lb and 60 lb bags"
+      "text": "Worked example 1: adding a safety margin"
     },
     {
       "type": "p",
-      "text": "The table below uses the same 10 x 10 x 4 inch slab. The volume is the same in both rows. Only the bag yield changes."
+      "text": "The calculator's extra percentage starts at 0%. Enter 10% and the 80 lb count for the same slab goes from 56 to 62 bags, an exact count of 61.1. With 60 lb bags, 10% extra takes the count from 75 to 82 bags. Ten percent is used here only to show the effect; the right margin depends on your base and how carefully the forms are set."
+    },
+    {
+      "type": "h2",
+      "text": "Worked example 2: an uneven base"
+    },
+    {
+      "type": "p",
+      "text": "Forms are set to a planned thickness, but the ground inside them rarely is perfectly flat. If low spots mean the slab averages 4.5 in instead of 4 in, the volume becomes 37.5 cu ft, or 1.39 cu yd, and the 80 lb count rises to 63 bags. Half an inch across 100 sq ft adds seven bags, more than a 10% margin would. That is why measuring depth at several points inside the forms, before you buy, is worth more than any rule of thumb. Quikrete's instructions call for tamping and compacting the sub-base until firm and filling the form to its full depth, which is another reason the real volume is set by the ground, not by the form boards."
+    },
+    {
+      "type": "h2",
+      "text": "Running short mid-pour"
+    },
+    {
+      "type": "p",
+      "text": "Quikrete's slab instructions say to fill the form to full depth, working continuously from one end to the other, and to avoid partial-depth fills, which can lead to cold joints. In plain terms, you want every bag you need on site before you start mixing. Running short partway through means stopping while the first section starts to set. For a bagged pour, a few extra bags you can return unopened are cheaper than a second trip in the middle of the job."
+    },
+    {
+      "type": "h2",
+      "text": "Can you actually mix 56 bags?"
+    },
+    {
+      "type": "p",
+      "text": "Quikrete's data sheet says to allow at least 1 cu ft of mixer capacity for each 80 lb bag mixed at one time, and to start with about 6 pints of water per 80 lb bag, with a final water content of about 6 to 9 pints. For this slab, that is a starting point of 336 pints, or 42 gallons, of water, and 56 separate batches in a one-bag mixer. The data sheet lists hand mixing as an option too, but at this volume that is a long day. Plan the number of mixers and helpers around the bag count, because the slab has to be placed and finished while it is still workable."
+    },
+    {
+      "type": "h2",
+      "text": "Bags or ready-mix: a quantity view"
+    },
+    {
+      "type": "p",
+      "text": "Bagged concrete suits small slabs, pads and repairs, where a few dozen bags can be mixed and placed without rushing. A 10 x 10 slab sits near the point where it is worth getting a ready-mix quote as well. Use the 1.23 cu yd figure when you call, and add your margin. Suppliers often have a minimum order or charge extra for small loads, and the truck needs to get close enough to the forms, so compare the delivered price against the bag total plus mixer rental, not against the bags alone."
     },
     {
       "type": "ul",
       "items": [
-        "80 lb bag, 0.60 cu ft yield: exact count 55.6 bags, buy 56 bags.",
-        "60 lb bag, 0.45 cu ft yield: exact count 74.1 bags, buy 75 bags.",
-        "Total volume for both rows: 33.33 cu ft, or 1.23 cu yd."
+        "Bags make sense when the area is small, the site is hard to reach, or you want to pour in sections.",
+        "Ready-mix is worth pricing when the bag count is in the dozens, the slab must be placed in one continuous pour, or you do not have enough mixers and helpers.",
+        "Either way, order by volume plus margin, and measure depth inside the forms first."
       ]
     },
     {
-      "type": "p",
-      "text": "The smaller bag needs more bags to hold the same volume. That is why bag size matters. A larger bag means fewer bags to lift, fewer trips to the car or truck, and less chance of running short partway through a pour."
-    },
-    {
       "type": "h2",
-      "text": "Why bag yield matters"
-    },
-    {
-      "type": "p",
-      "text": "Bag yield is the amount of finished concrete one bag makes when mixed with water. It is not the same as the weight of the bag, because the dry mix gains volume when water is added. A bag labeled 80 lb does not always yield exactly 0.60 cu ft, and a 60 lb bag does not always yield exactly 0.45 cu ft."
-    },
-    {
-      "type": "p",
-      "text": "Always check the yield printed on the product label before you buy, because products differ. If your label shows a different yield, divide the 33.33 cu ft by that number instead and round up to a whole bag."
-    },
-    {
-      "type": "p",
-      "text": "Thickness scales the volume in proportion, the same way length and width do. Doubling any one of the three dimensions doubles the volume. Use your real measurements in the calculator rather than reusing this example."
-    },
-    {
-      "type": "h2",
-      "text": "Adding extra for spillage"
-    },
-    {
-      "type": "p",
-      "text": "The calculator has an optional extra percentage for spillage, waste and uneven ground. This example uses 0 percent, so the counts above are the bare minimum. Many people add a margin so they do not run short mid-pour. When you add extra, the calculator applies it to the same volume and recalculates the bag count."
-    },
-    {
-      "type": "h2",
-      "text": "When ready-mix may be worth comparing"
-    },
-    {
-      "type": "p",
-      "text": "Bags make sense for small slabs, repairs and projects where you can mix in batches. For this 1.23 cu yd slab, the count is 56 bags of 80 lb mix, which is a lot of lifting and mixing for one pour. At some point, hauling and mixing that many bags takes more effort than ordering concrete by the cubic yard."
-    },
-    {
-      "type": "p",
-      "text": "Compare the two options when:"
+      "text": "Buy more when..."
     },
     {
       "type": "ul",
       "items": [
-        "The slab must be poured continuously, and mixing bags by hand would take too long to keep the pour going.",
-        "You have no clean, dry place to stack many bags out of the weather.",
-        "The volume is large enough that one delivered load is simpler than many bag runs.",
-        "A supplier can deliver to the pour area, and the truck can reach it."
+        "The base has low spots, soft areas or loose fill. Measure depth at several points and use the average.",
+        "The forms are not perfectly square or level.",
+        "You are mixing by hand or in a small mixer, where some material is always lost in the barrel and on the ground.",
+        "The store is far away or closes before you will finish. A second trip mid-pour is the expensive kind.",
+        "You are pouring in hot, dry or windy weather and cannot afford any pause between batches."
       ]
-    },
-    {
-      "type": "p",
-      "text": "Ask a local ready-mix supplier for a quote based on the cubic yard figure. The calculator gives you the 1.23 cu yd number to start that conversation. Pricing and delivery minimums vary by supplier, so get the quote from them directly."
     },
     {
       "type": "h2",
-      "text": "Quick checklist before you buy"
+      "text": "Common mistakes"
     },
     {
-      "type": "ol",
+      "type": "ul",
       "items": [
-        "Measure the length and width of the slab in feet.",
-        "Choose the thickness in inches.",
-        "Pick the bag size you plan to buy and find its yield on the label.",
-        "Run the numbers in the [Concrete Calculator](/concrete-calculator) and round up to whole bags.",
-        "Decide whether to add an extra percentage for spillage.",
-        "Compare bag counts with a ready-mix quote if the volume is large."
+        "Treating bag weight as volume. A 40 lb bag yields 0.30 cu ft, so it takes 112 bags for this slab, not double the 80 lb count rounded loosely.",
+        "Entering thickness in feet or as a fraction of a foot when the calculator asks for inches.",
+        "Measuring the form boards instead of the actual depth of the hole inside them.",
+        "Buying the exact count with no margin, then running short at the last corner.",
+        "Comparing a ready-mix quote with the price of bags alone, ignoring the mixer, water and labor.",
+        "Mixing two products in one slab because the store ran out of the first one."
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Product differences that change the count"
+    },
+    {
+      "type": "p",
+      "text": "The yields above are for Quikrete's standard Concrete Mix. Other mixes in the same aisle, such as high-strength, crack-resistant or fast-setting products, carry their own yield on the bag. At this volume, even a small difference in yield per bag adds up across dozens of bags. Quikrete also says its Concrete Mix is designed for pours 2 in thick or more, so very thin toppings call for a different product with its own figures. When you change products, change the yield in your math too."
     },
     {
       "type": "h2",
@@ -150,35 +249,31 @@
     },
     {
       "type": "h3",
-      "text": "Why does the calculator round up the bag count?"
-    },
-    {
-      "type": "p",
-      "text": "You cannot buy part of a bag, and rounding up makes sure you have enough mix. For this example, 55.6 bags becomes 56 bags of 80 lb mix."
-    },
-    {
-      "type": "h3",
       "text": "Why is the 60 lb count higher than the 80 lb count?"
     },
     {
       "type": "p",
-      "text": "In this example, the 60 lb bag yields 0.45 cu ft and the 80 lb bag yields 0.60 cu ft. The 60 lb yield is the smaller of the two, so each bag holds less concrete and more bags are needed. That is why 75 bags of 60 lb mix is more than 56 bags of 80 lb mix for the same 33.33 cu ft."
+      "text": "Each 60 lb bag yields 0.45 cu ft against 0.60 cu ft for an 80 lb bag, so more bags are needed for the same 33.33 cu ft: 75 bags of 60 lb mix against 56 bags of 80 lb mix."
     },
     {
       "type": "h3",
-      "text": "What if my slab is not square?"
+      "text": "Why does the calculator round up?"
     },
     {
       "type": "p",
-      "text": "Enter your own length and width. Volume is the length times the width times the thickness, so a rectangle with different sides gets its own result. Use the [Concrete Calculator](/concrete-calculator) with your measurements rather than the square example here."
+      "text": "You cannot buy part of a bag, and rounding down would leave you short. An exact count of 55.6 becomes 56 bags."
     },
     {
       "type": "h3",
-      "text": "Should I trust the yield on the bag or the calculator?"
+      "text": "Is the yield on the bag or the calculator right?"
     },
     {
       "type": "p",
-      "text": "Trust the yield printed on your product label, because products differ. Use the calculator for the volume and the bag math, and replace its yield with the one on your bag if they do not match."
+      "text": "The bag. If the yield printed on the bag differs from the figures here, divide your cubic feet by the number on the bag."
+    },
+    {
+      "type": "p",
+      "text": "Wear impervious gloves, a mask and eye protection when mixing, as Quikrete's safety section directs, and check the yield and directions on the bag or on the manufacturer's data sheet before you buy."
     }
   ]
 }

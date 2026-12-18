@@ -1,8 +1,9 @@
 {
   "slug": "how-many-deck-boards-12x16-deck",
-  "title": "How Many Deck Boards Do I Need for a 12x16 Deck?",
-  "description": "For a 12x16 foot deck using 5.5 inch boards, 16 foot lengths and 3/16 inch gaps, you need 26 boards. Here is how the count works.",
+  "title": "Deck Boards for a 12x16 Deck: Gaps, Board Lengths and Border Boards",
+  "description": "A 12x16 deck takes 26 boards of 16 ft at standard gaps. See how board length, hidden clips, nominal widths and a picture-frame border change the order.",
   "published": "2026-11-07",
+  "updated": "2026-12-18",
   "relatedTool": "deck-board-calculator",
   "sources": [
     {
@@ -18,95 +19,251 @@
         "deckWidthFt": 12,
         "boardLengthFt": "16"
       }
+    },
+    {
+      "calculator": "deck-board-calculator",
+      "input": {
+        "deckLengthFt": 16,
+        "deckWidthFt": 12,
+        "boardLengthFt": "12"
+      }
+    },
+    {
+      "calculator": "deck-board-calculator",
+      "input": {
+        "deckLengthFt": 16,
+        "deckWidthFt": 12,
+        "boardLengthFt": "20"
+      }
+    },
+    {
+      "calculator": "deck-board-calculator",
+      "input": {
+        "deckLengthFt": 12,
+        "deckWidthFt": 16,
+        "boardLengthFt": "12"
+      }
+    },
+    {
+      "calculator": "deck-board-calculator",
+      "input": {
+        "deckLengthFt": 16,
+        "deckWidthFt": 12,
+        "boardLengthFt": "16",
+        "gapIn": 0.375
+      }
+    },
+    {
+      "calculator": "deck-board-calculator",
+      "input": {
+        "deckLengthFt": 16,
+        "deckWidthFt": 12,
+        "boardLengthFt": "16",
+        "boardWidthIn": 6
+      }
+    },
+    {
+      "calculator": "deck-board-calculator",
+      "input": {
+        "deckLengthFt": 16,
+        "deckWidthFt": 12,
+        "boardLengthFt": "16",
+        "wastePct": 10
+      }
+    },
+    {
+      "calculator": "deck-board-calculator",
+      "input": {
+        "deckLengthFt": 15.05,
+        "deckWidthFt": 11.05,
+        "boardLengthFt": "16"
+      }
     }
   ],
   "body": [
     {
       "type": "p",
-      "text": "For a 12 by 16 foot deck with 5.5 inch actual board width, 16 foot boards and 3/16 inch gaps, you need 26 boards. Run the boards along the 16 foot length and you need 1 board per row, with 26 rows across the 12 foot width."
+      "text": "With boards running the long way, a 12 by 16 ft deck surface takes 26 boards of 16 ft each, or 416 linear ft, when each board is 5.5 in wide and the gaps are 3/16 in. That is the count the [Deck Board Calculator](/deck-board-calculator) gives by default. It is also the smallest order that could possibly work, because it assumes every board is perfect, every row is one full board and nothing gets trimmed. The rest of this guide is about the choices that move the number: board width, gap size, board length, layout direction and a border."
     },
     {
       "type": "p",
-      "text": "Use the [Deck Board Calculator](/deck-board-calculator) with your own measurements. Enter the deck length and width, the actual width of the board you plan to buy, the board length and the gap. The steps below show how the result is built, so you can check it by hand."
+      "text": "This guide covers surface boards only. Framing, fasteners per board and anything about how the deck is supported are outside its scope."
     },
     {
       "type": "h2",
-      "text": "The worked example"
-    },
-    {
-      "type": "p",
-      "text": "This example uses a deck 16 feet long and 12 feet wide. The boards run along the 16 foot length, so the 12 foot width is the distance the rows cover."
-    },
-    {
-      "type": "h2",
-      "text": "How the count works"
+      "text": "How the count is built"
     },
     {
       "type": "ol",
       "items": [
-        "Measure the width that runs across the boards and convert it to inches. Here the deck width is 12 ft.",
-        "Add the gap to the actual board width. The actual width is 5.5 in and the gap is 0.1875 in, so each board uses that combined width in its row.",
-        "Divide the deck width in inches by that combined width and round up. That gives the number of rows, which is 26 rows here.",
-        "Divide the deck length by the board length and round up. The 16 ft deck length matches the 16 ft board, so the result is 1 board per row.",
-        "Multiply rows by boards per row to get the number of boards, and multiply that by the board length to get the total length. That gives 26 boards and 416 linear ft of decking."
+        "Take the dimension across the boards, here 12 ft, and convert it to inches: 144 in.",
+        "Add the gap to the actual board width. A 5.5 in board plus a 3/16 in gap takes up 5.6875 in per row.",
+        "Divide and round up: 144 / 5.6875 is a little over 25, so you need 26 rows.",
+        "Divide the dimension along the boards by the board length and round up. A 16 ft deck with 16 ft boards needs 1 board per row.",
+        "Multiply rows by boards per row: 26 boards."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Actual width, not the name on the rack"
+    },
+    {
+      "type": "p",
+      "text": "Deck boards are sold by a nominal size, and the real board is narrower. A board sold as a 6 in board is often 5.5 in wide in reality. The calculator asks for the actual width for that reason. If you enter 6 in instead of 5.5 in for this deck, it returns 24 boards, two fewer than you really need. Two boards short sounds small, but it means a second trip and possibly a board from a different batch. Read the actual width on the product page or tag, and if a product line comes in more than one width, check which one you are pricing."
+    },
+    {
+      "type": "h2",
+      "text": "Gaps: what Trex recommends and why it changes the count"
+    },
+    {
+      "type": "p",
+      "text": "Gaps let water drain and give boards room to move. Trex's spacing guide recommends a width-to-width gap of 3/16 in for its composite boards in all weather, and says its boards can be spaced anywhere from 3/16 in to 3/8 in. For decks under trees, it suggests widening the side gaps from 3/16 in to 3/8 in so leaves and seeds can pass through. Ends are different, because composite boards move more along their length: Trex lists an end-to-end gap of 1/8 in when installing above 40°F and 3/16 in below 40°F, and 1/4 in above 40°F or 1/2 in below 40°F where a board end meets a solid object such as a house wall."
+    },
+    {
+      "type": "p",
+      "text": "Hidden fastener systems set the side gap for you. Trex says its Hideaway hidden clips are designed to create a 1/4 in gap. For this 12 ft width, a 1/4 in gap still gives 26 rows. A 3/8 in gap gives 25 boards, because each row takes up more width and fewer rows fit. A wider gap never means more boards; it means the same number or fewer."
+    },
+    {
+      "type": "p",
+      "text": "Wood behaves differently. Trex notes that pressure-treated lumber can be very wet from the treatment process and that the gaps between recently treated boards grow as the boards dry and shrink. It suggests checking that wood boards are below 15% moisture content before installing them. If you lay wet treated boards tight, the final gap is wider than what you set, which is one reason wood and composite products publish different spacing."
+    },
+    {
+      "type": "table",
+      "caption": "Gap size and board count for a 12x16 deck (5.5 in boards, 16 ft lengths)",
+      "head": [
+        "Side gap",
+        "Where it comes from",
+        "Rows / boards"
+      ],
+      "rows": [
+        [
+          "3/16 in",
+          "Trex width-to-width recommendation; calculator default",
+          "26"
+        ],
+        [
+          "1/4 in",
+          "Gap set by Trex Hideaway hidden clips",
+          "26"
+        ],
+        [
+          "3/8 in",
+          "Upper end of the Trex range; suggested under trees",
+          "25"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Choosing a board length to cut waste"
+    },
+    {
+      "type": "p",
+      "text": "Board length is where most of the extra material goes. The calculator places whole boards end to end in each row and rounds up, so any length that does not divide the deck evenly leaves an offcut in every row."
+    },
+    {
+      "type": "table",
+      "caption": "Board length options for a 12 ft x 16 ft deck, boards running the 16 ft way",
+      "head": [
+        "Board length",
+        "Boards per row",
+        "Boards",
+        "Linear ft",
+        "Left over per row"
+      ],
+      "rows": [
+        [
+          "12 ft",
+          "2",
+          "52",
+          "624",
+          "8 ft offcut"
+        ],
+        [
+          "16 ft",
+          "1",
+          "26",
+          "416",
+          "None, and no room to trim"
+        ],
+        [
+          "20 ft",
+          "1",
+          "26",
+          "520",
+          "4 ft offcut"
+        ]
       ]
     },
     {
       "type": "p",
-      "text": "So the answer is 26 boards, each 16 feet long, for a total of 416 linear ft of decking."
+      "text": "Two lessons come out of that table. First, 12 ft boards on a 16 ft run are the worst choice: you buy 624 linear ft to cover what 416 linear ft could. Second, an exact match is not automatically the best choice. A 16 ft board on a 16 ft run leaves nothing to square up the ends and nothing to cover the end gap at a wall, so it only works if the run is slightly shorter than the board or the ends can overhang and be trimmed. Check the actual board length on the product page, since you are relying on it to the inch."
     },
     {
       "type": "h2",
-      "text": "Actual width vs. nominal width"
+      "text": "Worked example: turning the boards the other way"
     },
     {
       "type": "p",
-      "text": "Lumber is sold by its nominal size, but the board you get is narrower than its name suggests. A deck board can be labeled with one width while its actual width is smaller."
-    },
-    {
-      "type": "p",
-      "text": "Always enter the actual width from the product tag or product page, not the nominal name. A larger width gives fewer rows, so using the nominal width could leave you short on boards."
+      "text": "Run the boards along the 12 ft side instead and the 16 ft side becomes the width the rows cover. With 12 ft boards, that layout takes 34 boards, one per row, for 408 linear ft. That is slightly less material than the 16 ft layout, but eight more boards to handle and fasten, and the boards are shorter. Neither direction is right for every deck; the point is to run the calculator both ways and compare linear feet, board count and the lengths your supplier actually stocks."
     },
     {
       "type": "h2",
-      "text": "Why the 3/16 inch gap matters"
+      "text": "Worked example: a picture-frame border"
     },
     {
       "type": "p",
-      "text": "Decking needs a small space between boards so water can drain and the wood can swell and shrink. The calculator's default gap is 3/16 inch, the spacing used in Trex's published guidance."
+      "text": "A picture frame is a border of boards laid around the edge, with the field boards running inside it. It changes the order in two ways. The border itself is roughly the perimeter of the deck: 16 + 16 + 12 + 12 = 56 linear ft, plus whatever is lost at the corner cuts. With 16 ft boards, the two long sides take one board each, and each short side takes a 16 ft board cut down to 12 ft, so plan on 4 border boards with two 4 ft offcuts."
     },
     {
       "type": "p",
-      "text": "Every row adds one more gap, so the gaps add up across the deck. Check your product's instructions for the spacing it requires and enter that value."
+      "text": "The field inside the border shrinks by one board width plus a gap on each side, about 11.4 in in each direction. That leaves a field of roughly 15.05 ft by 11.05 ft. Entered into the calculator with 16 ft boards, the field takes 24 boards. Add the 4 border boards and the deck needs 28 boards before any extra, two more than the plain layout. The field boards also end up about a foot longer than they need to be, so ask whether a shorter stock length fits the field better. Check the installation guide for the board you are buying for how the border meets the field, because that detail can change the gaps and the cut lengths."
     },
     {
       "type": "h2",
-      "text": "Choosing a board length"
+      "text": "Worked example: adding an allowance"
     },
     {
       "type": "p",
-      "text": "Pick a board length that matches or fits your deck length. When the board length equals the deck length, each row is one board and there are no end joints."
-    },
-    {
-      "type": "p",
-      "text": "If you use shorter boards, each row needs more than one board joined at the ends, and some of each board is used up by the cut. A board exactly the deck length also leaves no room to trim the ends square, so add extra boards to cover trimming, cuts and damaged pieces."
+      "text": "The calculator's extra boards setting defaults to 0%, because the right amount depends on the deck. As an illustration, entering 10% on the basic 12 x 16 layout turns 26 boards into 29 boards, or 464 linear ft. The calculator rounds up after adding the percentage, so small allowances on small decks still add at least one whole board."
     },
     {
       "type": "h2",
-      "text": "Check the numbers before you buy"
+      "text": "Buy more when..."
     },
     {
       "type": "ul",
       "items": [
-        "Measure the deck twice and confirm which direction the boards will run.",
-        "Swapping the layout changes the count. Switch the length and width inputs for the other direction and run the calculator again.",
-        "Use the extra boards setting to add a margin for cuts and damaged pieces.",
-        "Check the actual width and board length printed on the product label, since products differ."
+        "The deck length does not match a stock board length, so every row produces an offcut.",
+        "You are adding a picture-frame border or a breaker board down the middle, both of which need their own boards and cuts.",
+        "The layout is diagonal. Angled ends waste more of each board than square ends.",
+        "The run matches the board length exactly, leaving no room to trim ends square.",
+        "You are buying wood boards and expect to reject a few for twist, splits or large knots.",
+        "The color or product line could change before you finish. A board bought later may not match."
       ]
     },
     {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Entering the nominal width. On this deck, 6 in instead of 5.5 in leaves you two boards short.",
+        "Using one gap for everything. Side gaps, end gaps and gaps against a wall are different, and they change with temperature for composite products.",
+        "Assuming a wider gap needs more boards. It needs the same number or fewer.",
+        "Choosing board length by price per board instead of price per linear foot actually used.",
+        "Forgetting that a border takes boards out of the field calculation as well as adding its own.",
+        "Measuring the deck once and in only one direction."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Product differences that change the order"
+    },
+    {
       "type": "p",
-      "text": "If you are also planning the deck's surface area, the [Square Footage Calculator](/square-footage-calculator) gives the area in square feet."
+      "text": "Composite boards with grooved edges are often installed with hidden clips that fix the gap, while square-edge boards are face-fastened and gapped with spacers. If a product comes in both edge styles, confirm which one each part of your layout needs before you count, because the border and the field may not use the same version. Wood and composite also gap differently, as described above. And stock lengths vary by product and store, so check which of the lengths in the calculator you can actually buy before settling on a layout."
     },
     {
       "type": "h2",
@@ -114,27 +271,31 @@
     },
     {
       "type": "h3",
-      "text": "Should I run deck boards across the width or along the length?"
+      "text": "Should deck boards run along the length or across it?"
     },
     {
       "type": "p",
-      "text": "Many people run boards along the longer side because it means fewer joints, but the right direction depends on your design. Try both settings in the calculator and compare the board counts and lengths."
+      "text": "It depends on the design and on the lengths you can buy. Run the [Deck Board Calculator](/deck-board-calculator) both ways and compare linear feet as well as board count."
     },
     {
       "type": "h3",
-      "text": "Do I need extra boards?"
+      "text": "Does the gap really make a difference?"
     },
     {
       "type": "p",
-      "text": "Usually, yes. Extra boards cover cuts, defects and pieces you set aside. Leave the extra setting at zero only if you are certain no boards will be cut or damaged."
+      "text": "On this deck, going from 3/16 in to 3/8 in drops the count from 26 to 25 boards. On wider decks the difference grows, so enter the gap your product's installation guide calls for."
     },
     {
       "type": "h3",
-      "text": "Does the gap change the number of boards?"
+      "text": "How many extra boards should I buy?"
     },
     {
       "type": "p",
-      "text": "Yes. Each board in a row takes up its actual width plus the gap, so a wider gap means more rows across the deck. Enter the gap your product's instructions call for."
+      "text": "There is no single figure for every deck. Start at zero, then add for borders, diagonal layouts, mismatched lengths and boards you may reject, using the list above."
+    },
+    {
+      "type": "p",
+      "text": "Gap sizes and widths in this guide come from Trex's published guidance for its own products. Other brands publish their own. Check the manufacturer's installation guide and the product label for the board you buy before you finalize the count."
     }
   ]
 }

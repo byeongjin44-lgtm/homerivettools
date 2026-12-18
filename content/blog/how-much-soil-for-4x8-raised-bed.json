@@ -1,13 +1,14 @@
 {
   "slug": "how-much-soil-for-4x8-raised-bed",
-  "title": "How Much Soil for a 4x8 Raised Bed? Cubic Yards and Bags",
-  "description": "A 4x8 raised bed filled 12 inches deep needs 1.19 cu yd of soil in bulk, or 22 bags of 1.5 cu ft each. Here is how to work out the number for your own bed.",
+  "title": "Filling a 4x8 Raised Bed: Soil Volume, Bag Sizes and Mix Ratios",
+  "description": "Turn a 4x8 raised bed into cubic feet, bags and bulk yards, then split the fill into topsoil and compost using Iowa State Extension's mix ratios.",
   "published": "2026-11-10",
+  "updated": "2026-12-18",
   "relatedTool": "mulch-calculator",
   "sources": [
     {
-      "title": "Mississippi State University Extension: Calculate mulch, soil needs for plant beds",
-      "url": "https://extension.msstate.edu/news/southern-gardening/1997/calculate-mulch-soil-needs-for-plant-beds"
+      "title": "Iowa State University Extension and Outreach: What would be a good soil mix for a raised bed?",
+      "url": "https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed"
     }
   ],
   "calculations": [
@@ -19,79 +20,242 @@
         "depthIn": 12,
         "bagCuFt": "1.5"
       }
+    },
+    {
+      "calculator": "mulch-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 4,
+        "depthIn": 12,
+        "bagCuFt": "2"
+      }
+    },
+    {
+      "calculator": "mulch-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 4,
+        "depthIn": 12,
+        "bagCuFt": "3"
+      }
+    },
+    {
+      "calculator": "mulch-calculator",
+      "input": {
+        "lengthFt": 7.75,
+        "widthFt": 3.75,
+        "depthIn": 12,
+        "bagCuFt": "1.5"
+      }
+    },
+    {
+      "calculator": "mulch-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 4,
+        "depthIn": 13,
+        "bagCuFt": "1.5"
+      }
+    },
+    {
+      "calculator": "mulch-calculator",
+      "input": {
+        "lengthFt": 16,
+        "widthFt": 4,
+        "depthIn": 12,
+        "bagCuFt": "2"
+      }
+    },
+    {
+      "calculator": "mulch-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 4,
+        "depthIn": 8.4,
+        "bagCuFt": "1.5"
+      }
+    },
+    {
+      "calculator": "mulch-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 4,
+        "depthIn": 3.6,
+        "bagCuFt": "1.5"
+      }
+    },
+    {
+      "calculator": "mulch-calculator",
+      "input": {
+        "lengthFt": 8,
+        "widthFt": 4,
+        "depthIn": 4,
+        "bagCuFt": "1.5"
+      }
     }
   ],
   "body": [
     {
       "type": "p",
-      "text": "A 4x8 raised bed filled 12 inches deep needs 1.19 cu yd of soil in bulk, or 22 bags if you buy 1.5 cu ft bags. Those figures come from the same volume math used for topsoil, compost and mulch."
-    },
-    {
-      "type": "p",
-      "text": "To run your own numbers, enter your bed's length, width, depth and bag size into the [Mulch & Soil Calculator](/mulch-calculator). The steps below show what the calculator does with those measurements, so you can check the result yourself."
+      "text": "A 4 by 8 ft raised bed filled 12 inches deep holds 32 cu ft of soil. That is 1.19 cu yd if you buy in bulk, or 22 bags of 1.5 cu ft each. The [Mulch & Soil Calculator](/mulch-calculator) does that conversion for any bed. This guide covers what happens next: measuring the inside of the bed rather than the outside, splitting the volume into topsoil and compost, choosing a bag size, and deciding how much extra to have on hand for settling."
     },
     {
       "type": "h2",
-      "text": "The worked example: an 8 ft by 4 ft bed, 12 inches deep"
-    },
-    {
-      "type": "p",
-      "text": "The bed in this example is 8 feet long, 4 feet wide and 12 inches deep, and the bags are 1.5 cu ft each. The calculator works through it in four steps."
+      "text": "The basic volume"
     },
     {
       "type": "ol",
       "items": [
-        "Find the bed area. Multiply the length by the width. For an 8 ft by 4 ft bed, the area is 32 sq ft.",
-        "Find the volume. Multiply the area by the depth. Because the depth is 12 inches, which is 1 foot, the volume is 32 cu ft.",
-        "Convert to cubic yards. Divide the volume in cubic feet by 27, since one cubic yard equals 27 cubic feet. That gives 1.19 cu yd of bulk soil.",
-        "Convert to bags. Multiply the cubic yards by 27, then divide by the bag size of 1.5 cu ft. With 1.5 cu ft bags, the calculator gives 22 bags."
+        "Multiply the inside length by the inside width: 8 x 4 = 32 sq ft.",
+        "Multiply by the fill depth in feet. Twelve inches is 1 ft, so the volume is 32 cu ft.",
+        "Divide by 27 for cubic yards, the unit bulk soil is sold in: 1.19 cu yd.",
+        "Divide the cubic feet by the bag size and round up for a bag count."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Worked example 1: the bag size changes the count"
+    },
+    {
+      "type": "table",
+      "caption": "Bags to fill 32 cu ft (a 4 x 8 ft bed, 12 in deep)",
+      "head": [
+        "Bag size",
+        "Bags to buy",
+        "Volume bought",
+        "Left over"
+      ],
+      "rows": [
+        [
+          "1.5 cu ft",
+          "22",
+          "33 cu ft",
+          "1 cu ft"
+        ],
+        [
+          "2 cu ft",
+          "16",
+          "32 cu ft",
+          "None"
+        ],
+        [
+          "3 cu ft",
+          "11",
+          "33 cu ft",
+          "1 cu ft"
+        ]
       ]
     },
     {
       "type": "p",
-      "text": "The calculator's formula for bulk material is area in square feet times depth in inches, divided by 324. The 324 comes from the fact that one cubic yard covers 324 sq ft at a depth of one inch. You can use either method and reach the same answer."
+      "text": "Bag size on the shelf is a volume, printed in cubic feet or quarts. The weight of a bag says little about how much it fills, because a wet bag of compost and a dry bag of potting mix can weigh very different amounts for the same volume. Always compare the cubic feet on the bag. When the product lists only quarts, check the conversion on the label or the product page rather than guessing."
     },
     {
       "type": "h2",
-      "text": "Bulk or bags: which to choose"
+      "text": "Worked example 2: inside versus outside dimensions"
     },
     {
       "type": "p",
-      "text": "Bulk soil is delivered loose, usually by the cubic yard. It suits larger beds, or several beds at once, if you have a place for a delivery and a way to move the soil to the beds. Bags suit a single small bed or a site where a truck cannot reach."
-    },
-    {
-      "type": "p",
-      "text": "Bags come in several sizes. The calculator supports 1.5 cu ft, 2 cu ft and 3 cu ft bags. The bag count changes with the size you pick, so run the calculator again if you switch sizes."
+      "text": "A bed sold as 4 x 8 ft is often measured on the outside. Built from boards about 1.5 in thick, the inside is closer to 3.75 ft by 7.75 ft. At 12 in deep, that is 29.1 cu ft, or 1.08 cu yd, which comes to 20 bags of 1.5 cu ft instead of 22. Measure the inside, and measure the depth from the top of the soil you want to the ground or the bed's floor, not the full height of the sides if you plan to leave some rim showing."
     },
     {
       "type": "h2",
-      "text": "Common mistakes with raised bed soil"
+      "text": "Splitting the fill into a mix"
+    },
+    {
+      "type": "p",
+      "text": "Iowa State University Extension suggests two simple mixes for raised beds: equal parts topsoil, organic matter (well-rotted manure, compost or peat) and coarse sand, or about 70% topsoil and 30% compost. It also recommends checking that brought-in topsoil is free of soil-borne plant diseases and contaminants, and that compost is well finished and not too salty."
+    },
+    {
+      "type": "p",
+      "text": "For a 32 cu ft bed, the 70/30 mix means about 22.4 cu ft of topsoil and 9.6 cu ft of compost. In bulk, that is 0.83 cu yd of topsoil and 0.36 cu yd of compost. In 1.5 cu ft bags, it is 15 bags of topsoil and 7 bags of compost, 22 in all, the same as one product. The equal-parts mix works differently. Each third is about 10.7 cu ft, or 0.4 cu yd, which rounds up to 8 bags of each, 24 bags in total. Splitting into three products adds rounding three times, so a three-part mix can mean buying a couple more bags than a single blend for the same bed."
+    },
+    {
+      "type": "table",
+      "caption": "Mix options for a 4 x 8 ft bed, 12 in deep, in 1.5 cu ft bags",
+      "head": [
+        "Mix",
+        "Volume of each part",
+        "Bags of each",
+        "Total bags"
+      ],
+      "rows": [
+        [
+          "Single bagged blend",
+          "32 cu ft",
+          "22",
+          "22"
+        ],
+        [
+          "70% topsoil, 30% compost",
+          "22.4 cu ft and 9.6 cu ft",
+          "15 and 7",
+          "22"
+        ],
+        [
+          "Equal parts topsoil, organic matter, coarse sand",
+          "About 10.7 cu ft each",
+          "8 each",
+          "24"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Iowa State also advises against simply dumping the mix in on top of the ground. Remove any sod, loosen the existing soil, add a few inches of mix and work it in, then keep adding and mixing until the bed is full. Distinct layers of soil, it says, slow water movement and discourage root growth. That has a buying consequence: you want all the components on site before you start, so you can blend as you go instead of filling the bottom with one product and the top with another."
+    },
+    {
+      "type": "h2",
+      "text": "Worked example 3: allowing for settling"
+    },
+    {
+      "type": "p",
+      "text": "Loose soil and compost settle after the first few waterings, and organic matter shrinks as it breaks down over a season. How much depends on the mix, so there is no single figure that fits every bed. One practical approach is to run the calculator for a slightly deeper fill than you want to end with. For the 4 x 8 bed, a 13 in fill instead of 12 in gives 1.28 cu yd, or 24 bags of 1.5 cu ft, two more bags than the level fill. Iowa State also suggests grading the finished surface so it slopes slightly from the center of the bed toward the edges, so a little extra soil in the middle is useful either way."
+    },
+    {
+      "type": "h2",
+      "text": "Worked example 4: bulk for two beds"
+    },
+    {
+      "type": "p",
+      "text": "Two 4 x 8 beds, or one 4 x 16 bed, at 12 in deep need 2.37 cu yd, or 32 bags of 2 cu ft. At that volume, bulk soil starts to make sense: one delivery instead of a car full of bags, several times over. Bulk soil is usually sold by the cubic yard, and suppliers may sell only in whole or part yards, so round up to what they sell. You will also need a spot for the pile and a wheelbarrow to move it."
+    },
+    {
+      "type": "h2",
+      "text": "Buy more when..."
     },
     {
       "type": "ul",
       "items": [
-        "Using feet instead of inches for depth. A depth of 12 inches is 1 foot, but entering 12 as feet would give a bed far deeper than you planned.",
-        "Measuring the outside of the bed instead of the inside. Measure the space the soil will fill.",
-        "Assuming every bag holds the same amount. Bag sizes differ between brands, so check the cubic feet printed on the bag.",
-        "Forgetting that soil settles. Plan for the level to drop a little after watering and the first season, and check the bed after it settles.",
-        "Buying only the exact amount. If a bag count is close to a whole number, it is often wise to have a few extra bags on hand for uneven spots."
+        "The mix is compost-heavy or very fluffy. More organic matter means more settling as it breaks down.",
+        "You are using a three-part mix in bags, where each component rounds up separately.",
+        "The bed sits on uneven ground, so the depth varies from one end to the other. Measure depth at both ends and use the average.",
+        "You are buying bulk and the supplier sells in fixed increments.",
+        "You plan to top-dress later with mulch. That is a separate, shallow layer; run it through the calculator on its own at the depth you want."
       ]
     },
     {
       "type": "h2",
-      "text": "Check the label before you buy"
+      "text": "Common mistakes"
     },
     {
-      "type": "p",
-      "text": "Always check the coverage or yield printed on the product label, because products differ. The calculator uses standard volume formulas, but the actual amount in a bag or the coverage of a product can vary by brand and by how it is packed. If the label gives a different yield, use that number for your purchase."
+      "type": "ul",
+      "items": [
+        "Entering depth in feet instead of inches. The calculator asks for inches.",
+        "Measuring the outside of the bed. On a typical board bed this overstates the soil by a few bags.",
+        "Filling with topsoil alone, with no compost or other organic matter.",
+        "Layering products instead of blending them, which Iowa State warns can slow water and root growth.",
+        "Comparing bags by weight or price per bag rather than by cubic feet.",
+        "Buying the level-fill amount and finding the bed a couple of inches low after the first watering."
+      ]
     },
     {
       "type": "h2",
-      "text": "Related estimates"
+      "text": "Product differences that change the quantity"
     },
     {
       "type": "p",
-      "text": "The same method works for mulch around the bed. If you are covering a larger area, the [Mulch Calculator](/mulch-calculator#common-sizes) lists bulk and bag amounts for common bed sizes. To find the area of an odd-shaped space, the [Square Footage Calculator](/square-footage-calculator) handles rectangles, triangles and circles. For a room-sized measurement, see [How to Calculate Square Footage of a Room](/blog/how-to-calculate-square-footage-of-a-room)."
+      "text": "Bagged products differ in more than price. Garden soil, raised bed mix, topsoil and potting mix use different ingredients, and products with more organic matter tend to settle more. Bag sizes differ between brands, and some use quarts instead of cubic feet. Bulk soil from a supplier may be screened or unscreened, and a looser product can settle more than its delivered volume suggests. Whatever you buy, the volume on the label is what goes into the calculator."
     },
     {
       "type": "h2",
@@ -99,35 +263,31 @@
     },
     {
       "type": "h3",
+      "text": "How deep should a raised bed be filled?"
+    },
+    {
+      "type": "p",
+      "text": "That depends on what you plan to grow and on the bed itself. Use the depth you actually want to fill; the calculator handles any depth in inches."
+    },
+    {
+      "type": "h3",
       "text": "Can I use the same calculation for mulch or compost?"
     },
     {
       "type": "p",
-      "text": "Yes. Topsoil, compost and mulch all use the same volume formula in the Mulch & Soil Calculator. Enter your measurements, then check the label on the product you choose, since coverage varies by product."
+      "text": "Yes. The [Mulch & Soil Calculator](/mulch-calculator) uses the same volume math for mulch, topsoil and compost. Run a separate calculation for each layer at its own depth."
     },
     {
       "type": "h3",
-      "text": "What if my raised bed is a different size or depth?"
+      "text": "Is bulk soil cheaper than bags?"
     },
     {
       "type": "p",
-      "text": "Measure the inside length, the inside width and the depth you plan to fill. Enter those values into the [Mulch & Soil Calculator](/mulch-calculator) and it will give you the bulk and bag amounts for your bed."
-    },
-    {
-      "type": "h3",
-      "text": "Why should I keep a few extra bags?"
+      "text": "Often, at larger volumes, but delivery fees and minimum orders vary by supplier. Ask for the delivered price for your cubic yard figure and compare it with the bag total."
     },
     {
       "type": "p",
-      "text": "Soil settles, spills happen and uneven corners can need a little more. A small extra amount is a common way to avoid a second trip, but the exact extra depends on your bed and your habits."
-    },
-    {
-      "type": "h3",
-      "text": "Does the calculator tell me how many bags to buy for mulch too?"
-    },
-    {
-      "type": "p",
-      "text": "Yes. The calculator uses the same steps for mulch, topsoil and compost. Choose the bag size that matches what you can buy, then check the label on the bag for its actual volume."
+      "text": "Before you buy, check the volume printed on the bag and any mixing directions from the manufacturer. For odd-shaped beds, find the area first with the [Square Footage Calculator](/square-footage-calculator)."
     }
   ]
 }

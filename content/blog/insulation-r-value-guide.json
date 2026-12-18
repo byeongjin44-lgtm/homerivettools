@@ -1,0 +1,328 @@
+{
+  "slug": "insulation-r-value-guide",
+  "title": "R-Value to Inches and Bags: Estimating Insulation for Walls and an R-38 Attic Floor",
+  "description": "Turn a target R-value into thickness and a package count, see why a bag chart beats generic per-inch numbers, and compare walls with an R-38 attic floor.",
+  "published": "2026-11-13",
+  "updated": "2026-12-18",
+  "relatedTool": "insulation-calculator",
+  "sources": [
+    {
+      "title": "U.S. Department of Energy: Guide to home insulation",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_home_insulation.pdf"
+    },
+    {
+      "title": "University of Maryland Extension: Home energy and insulation",
+      "url": "https://extension.umd.edu/resource/home-energy-insulation"
+    },
+    {
+      "title": "ENERGY STAR: Attic insulation",
+      "url": "https://www.energystar.gov/products/energy_star_home_upgrade/attic_insulation"
+    },
+    {
+      "title": "ENERGY STAR: Recommended home insulation R-values",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values"
+    },
+    {
+      "title": "Owens Corning: AttiCat blown-in insulation technical information",
+      "url": "https://www.owenscorning.com/en-us/insulation/products/atticat"
+    }
+  ],
+  "calculations": [
+    {
+      "calculator": "insulation-calculator",
+      "input": {
+        "areaSqFt": 400,
+        "targetR": 13,
+        "rPerInch": 3.7,
+        "sqFtPerPackage": 40
+      }
+    },
+    {
+      "calculator": "insulation-calculator",
+      "input": {
+        "areaSqFt": 400,
+        "targetR": 13,
+        "rPerInch": 3.2,
+        "sqFtPerPackage": 40
+      }
+    },
+    {
+      "calculator": "insulation-calculator",
+      "input": {
+        "areaSqFt": 1000,
+        "targetR": 38,
+        "rPerInch": 2.5,
+        "sqFtPerPackage": 40
+      }
+    },
+    {
+      "calculator": "insulation-calculator",
+      "input": {
+        "areaSqFt": 1000,
+        "targetR": 38,
+        "rPerInch": 3.7,
+        "sqFtPerPackage": 40
+      }
+    },
+    {
+      "calculator": "insulation-calculator",
+      "input": {
+        "areaSqFt": 1000,
+        "targetR": 38,
+        "rPerInch": 3.2,
+        "sqFtPerPackage": 40
+      }
+    },
+    {
+      "calculator": "insulation-calculator",
+      "input": {
+        "areaSqFt": 1000,
+        "targetR": 38,
+        "rPerInch": 3.1,
+        "sqFtPerPackage": 40
+      }
+    },
+    {
+      "calculator": "insulation-calculator",
+      "input": {
+        "areaSqFt": 1000,
+        "targetR": 38,
+        "rPerInch": 2.2,
+        "sqFtPerPackage": 52.6
+      }
+    }
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Insulation is estimated in two separate numbers. Thickness is your target R-value divided by the product's R-value per inch. The package count is the area divided by the coverage one package gives at that thickness, rounded up. Mixing the two up, or taking them from different sources, is where most estimates go wrong."
+    },
+    {
+      "type": "p",
+      "text": "The [Insulation Calculator](/insulation-calculator) does both divisions. What it cannot do is pick the right per-inch value or coverage figure for you. This guide explains where those numbers come from, works through a wall and an attic floor, and shows why a manufacturer's bag chart should override a generic per-inch value whenever you have one."
+    },
+    {
+      "type": "h2",
+      "text": "R-value in one paragraph"
+    },
+    {
+      "type": "p",
+      "text": "R-value measures how well a material resists heat flow. Higher is better. The U.S. Department of Energy's home insulation guide uses the same definition. R-value is not a thickness: R-38 does not mean 38 inches. Each material has its own R-value per inch, and that per-inch figure is what converts a target into inches. ENERGY STAR says the most common types, fiberglass, cellulose and mineral wool, are roughly R-3 to R-3.5 per inch, which is a useful sanity check but not a substitute for your product's rating."
+    },
+    {
+      "type": "h2",
+      "text": "Typical R-value per inch by material"
+    },
+    {
+      "type": "p",
+      "text": "The University of Maryland Extension publishes a quick reference of approximate per-inch values. The thickness column below is what the calculator gives for an R-38 target with each of those values."
+    },
+    {
+      "type": "table",
+      "caption": "Approximate R-value per inch (UMD Extension) and the thickness each needs for R-38",
+      "head": [
+        "Material",
+        "Approx. R per inch",
+        "Thickness for R-38"
+      ],
+      "rows": [
+        [
+          "Loose-fill cellulose",
+          "3.7",
+          "10.27 in"
+        ],
+        [
+          "Fiberglass batts or rolls",
+          "3.2",
+          "11.88 in"
+        ],
+        [
+          "Mineral wool",
+          "3.1",
+          "12.26 in"
+        ],
+        [
+          "Loose-fill fiberglass",
+          "2.2",
+          "17.27 in"
+        ],
+        [
+          "Example product used below",
+          "2.5",
+          "15.2 in"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The spread is wide. Depending on the material, R-38 is anywhere from about 10 to more than 17 inches deep. UMD gives the same kind of comparison for R-49: about 15 inches of fiberglass batts or about 13 inches of loose-fill cellulose. If you compare quotes or products, compare them at the same R-value, not the same depth."
+    },
+    {
+      "type": "h2",
+      "text": "Example 1: an exterior wall to R-13"
+    },
+    {
+      "type": "p",
+      "text": "Say you are filling 400 sq ft of exterior wall cavity to a target of R-13 with a product rated R-3.7 per inch, sold in packages that cover 40 sq ft each."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Thickness: 13 divided by 3.7 is 3.51 in.",
+        "Packages: 400 divided by 40 is exactly 10 packages."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Swap in a fiberglass batt at about R-3.2 per inch and the thickness rises to 4.06 in, while the count stays at 10 packages if those packages also cover 40 sq ft each. Check that on the label, because batts are sold by thickness and coverage differs between products. That is the key check for walls: compare the thickness with the depth of the cavity you are filling. If the product needs more depth than the cavity has, a single layer will not reach the target, and batts lose performance when squeezed. UMD notes that batts must be installed without compression to keep their rated value."
+    },
+    {
+      "type": "p",
+      "text": "For the area, measure each wall's length times height, add them and subtract windows and doors, because those openings are not filled. Measure the full wall first and subtract afterward so you can see how much each opening changes the total. Round the final square footage up."
+    },
+    {
+      "type": "h2",
+      "text": "Example 2: an attic floor to R-38"
+    },
+    {
+      "type": "p",
+      "text": "Now 1,000 square feet of attic floor, a target of R-38, a product rated R-2.5 per inch and packages listed at 40 sq ft each at that depth."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Thickness: 38 divided by 2.5 is 15.2 in.",
+        "Packages: 1,000 divided by 40 is exactly 25 packages, so there is nothing to round."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Measure the floor area you are covering, not the sloped surfaces above it. For a plain rectangle that is length times width. If the floor has several sections, add them up; [how to calculate square footage of a room](/blog/how-to-calculate-square-footage-of-a-room) covers the method for odd shapes."
+    },
+    {
+      "type": "h2",
+      "text": "Example 3: why a bag chart beats a per-inch number"
+    },
+    {
+      "type": "p",
+      "text": "Blown-in products are usually sold with a coverage chart printed on the bag and the manufacturer's site. Owens Corning's chart for AttiCat blown-in fiberglass lists, for R-38, 19 bags per 1,000 sq ft, a maximum net coverage of 52.6 sq ft per bag and a minimum thickness of 13.5 inches."
+    },
+    {
+      "type": "p",
+      "text": "Run the same 1,000 sq ft through the calculator with the generic loose-fill fiberglass value of R-2.2 per inch and that chart coverage. The calculator says 17.27 in and 20 packages. Two things stand out:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The generic per-inch value predicts a much deeper layer than this product's chart requires. For a specific product, the chart's minimum thickness is the figure to use, because it reflects how that product was rated.",
+        "The chart rounds its bag count to 19 per 1,000 sq ft, while 1,000 divided by 52.6 is slightly more than 19, so the calculator rounds up to 20. Buying the rounded-up count costs one bag and protects the coverage."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The chart also shows how coverage shrinks as the target rises. The same product's rows read:"
+    },
+    {
+      "type": "table",
+      "caption": "Excerpt from the Owens Corning AttiCat technical chart",
+      "head": [
+        "R-value",
+        "Bags per 1,000 sq ft",
+        "Max net coverage per bag",
+        "Minimum thickness"
+      ],
+      "rows": [
+        [
+          "R-30",
+          "14.6",
+          "68.5 sq ft",
+          "10.75 in"
+        ],
+        [
+          "R-38",
+          "19",
+          "52.6 sq ft",
+          "13.5 in"
+        ],
+        [
+          "R-49",
+          "25",
+          "39.9 sq ft",
+          "17 in"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A bag that covers 68.5 sq ft at R-30 covers only 52.6 sq ft at R-38. That is why the coverage you enter must be the figure for the depth you will actually install. Treat both the thickness and the bag count on a chart as minimums, and do not borrow one brand's chart for another brand's bag."
+    },
+    {
+      "type": "h2",
+      "text": "Choosing the target"
+    },
+    {
+      "type": "p",
+      "text": "This site does not tell you which R-value your home needs, because that depends on climate, the existing insulation and the house itself. Two agency references help you frame the question. ENERGY STAR says that if attic insulation is at or below the level of the floor joists, you probably need more, and its estimate for what you already have is the depth in inches multiplied by 3. Its retrofit table lists attic levels by climate zone, with R-38 shown as the amount to add over 3 to 4 inches of existing insulation in zones 2 and 3, and higher levels in colder zones. Check the table for your zone, and ask a qualified professional if you are unsure."
+    },
+    {
+      "type": "h2",
+      "text": "Buy more when"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The calculator's count lands just above a whole package. The extra package covers small measuring errors.",
+        "The area has many small or irregular sections, where cut-offs from batts are hard to use.",
+        "You are working from a generic per-inch value rather than the chart for your product. Get the chart first, then recalculate.",
+        "The product's chart lists a settled thickness that is different from the installed thickness. UMD notes loose-fill must go in at the proper density to prevent settling, so plan to the figure the chart gives for the long term."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Treating R-value as inches. Divide the target by the per-inch value; never multiply.",
+        "Using a per-inch value from a different product or a website average. Products with similar names can differ.",
+        "Entering coverage for the wrong depth. The coverage on a chart changes with every R-value row.",
+        "Forgetting to subtract windows and doors on walls, which inflates the order.",
+        "Assuming the thickness will fit. Check the cavity depth on walls and the available height on an attic floor.",
+        "Buying exactly the rounded-down count. Always round packages up."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "FAQ"
+    },
+    {
+      "type": "h3",
+      "text": "Where do I find the R-value per inch?"
+    },
+    {
+      "type": "p",
+      "text": "On the product label or the manufacturer's data sheet. If the label lists only a total R-value at a given thickness, divide one by the other to get the per-inch figure, but for blown-in products the bag chart is more reliable than any per-inch number."
+    },
+    {
+      "type": "h3",
+      "text": "Can I use the same package count for a different R-value?"
+    },
+    {
+      "type": "p",
+      "text": "No. Coverage per package changes with depth. Change the target and the coverage in the [Insulation Calculator](/insulation-calculator) together."
+    },
+    {
+      "type": "h3",
+      "text": "Does this cover how to install insulation?"
+    },
+    {
+      "type": "p",
+      "text": "No. This page is about material quantities only. For installation questions, follow the manufacturer's instructions or ask a qualified professional."
+    },
+    {
+      "type": "p",
+      "text": "Before you order, check the R-value, coverage and thickness printed on the bag or the manufacturer's chart for the exact product you are buying, and enter those figures instead of the examples on this page."
+    }
+  ]
+}

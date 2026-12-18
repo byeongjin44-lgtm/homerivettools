@@ -1,13 +1,22 @@
 {
   "slug": "how-many-rolls-of-wallpaper-do-i-need",
-  "title": "How Many Rolls of Wallpaper Do I Need? 10x12 Room Example",
-  "description": "A 10x12 room with 8 ft walls, one door and one window needs 7 double rolls of plain wallpaper, or 9 double rolls with a 21 in pattern repeat.",
+  "title": "Wallpaper Rolls Explained: Pattern Repeat, Single vs Double Rolls and a 10x12 Room",
+  "description": "The same 10x12 room needs 7 or 9 double rolls depending on the pattern repeat. How usable yield works, why rolls are priced single but sold double, and when to buy a spare.",
   "published": "2026-11-09",
+  "updated": "2026-12-18",
   "relatedTool": "wallpaper-calculator",
   "sources": [
     {
       "title": "Sherwin-Williams: How to estimate how much wallpaper you need",
       "url": "https://www.sherwin-williams.com/homeowners/how-to/wallpapering-how-tos/sw-article-dir-howtoestimate"
+    },
+    {
+      "title": "Sherwin-Williams: How much wallpaper to buy",
+      "url": "https://www.sherwin-williams.com/homeowners/how-to/wallpapering-how-tos/sw-article-dir-howmuchtobuy"
+    },
+    {
+      "title": "York Wallcoverings: Installation guide",
+      "url": "https://yorkwallcoverings.com/pages/installation-guide"
     }
   ],
   "calculations": [
@@ -30,93 +39,194 @@
         "heightFt": 8,
         "doors": 1,
         "windows": 1,
+        "repeatIn": 9
+      }
+    },
+    {
+      "calculator": "wallpaper-calculator",
+      "input": {
+        "lengthFt": 10,
+        "widthFt": 12,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 1,
+        "repeatIn": 15
+      }
+    },
+    {
+      "calculator": "wallpaper-calculator",
+      "input": {
+        "lengthFt": 10,
+        "widthFt": 12,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 1,
         "repeatIn": 21
+      }
+    },
+    {
+      "calculator": "wallpaper-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 15,
+        "heightFt": 8,
+        "doors": 1,
+        "windows": 2,
+        "repeatIn": 15
       }
     }
   ],
   "body": [
     {
       "type": "p",
-      "text": "For a 10x12 room with 8 ft walls, one door and one window, you need 7 double rolls of plain wallpaper with no pattern repeat. If the paper has a 21 in pattern repeat, you need 9 double rolls. The pattern repeat is the main reason the two answers differ, and it is easy to miss."
-    },
-    {
-      "type": "p",
-      "text": "You can run the numbers for your own room in the [Wallpaper Calculator](/wallpaper-calculator). Enter your own length, width, wall height, doors, windows and pattern repeat. The steps below show how the result is reached, so you can check it by hand."
+      "text": "Wallpaper is estimated by usable area, not by the paper on the roll. Some of every roll is trimmed off at the ceiling and baseboard, and some is lost lining up the pattern from one strip to the next. Sherwin-Williams handles this with a usable yield per single roll that drops as the pattern repeat gets longer. The [Wallpaper Calculator](/wallpaper-calculator) uses those yields, so the pattern repeat you enter matters as much as the size of the room."
     },
     {
       "type": "h2",
-      "text": "Worked example: a 10x12 room"
-    },
-    {
-      "type": "p",
-      "text": "The example room is 10 ft long and 12 ft wide, with 8 ft walls, one door and one window. Here is how the calculator gets from those measurements to a roll count, using plain paper with no pattern repeat:"
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Find the wall area. Add the length and width, double that to get the distance around the room, and multiply by the wall height. Then subtract the area of the door and window openings. For this room, that leaves 312 sq ft of wall to cover.",
-        "Find the usable area of one single roll. With no pattern repeat, one single roll gives 25 sq ft of usable coverage.",
-        "Divide the wall area by the usable area per roll and round up. For this room, 312 sq ft divided by 25 sq ft means you need 13 single rolls.",
-        "Convert single rolls to double rolls. A double roll holds two single rolls' worth of paper, so 13 single rolls becomes 7 double rolls. You cannot buy part of a roll, so the count is rounded up."
-      ]
-    },
-    {
-      "type": "p",
-      "text": "With plain paper, the answer is 7 double rolls, which is 13 single rolls."
-    },
-    {
-      "type": "h2",
-      "text": "Why the pattern repeat changes the count"
-    },
-    {
-      "type": "p",
-      "text": "A pattern repeat is the vertical distance before the design starts over. When you line up one strip with the next, the design has to match, so some paper is trimmed away at each seam. The longer the repeat, the more paper you may lose on each drop. The calculator reduces the usable area per roll to account for that loss."
-    },
-    {
-      "type": "p",
-      "text": "Using the same 10x12 room with a 21 in pattern repeat:"
-    },
-    {
-      "type": "ol",
-      "items": [
-        "The wall area is still 312 sq ft, because the room has not changed.",
-        "The usable area per single roll drops to 18 sq ft, compared with 25 sq ft for plain paper.",
-        "Divide the 312 sq ft of wall by 18 sq ft and round up. That gives 18 single rolls.",
-        "Convert 18 single rolls to double rolls. That gives 9 double rolls."
-      ]
-    },
-    {
-      "type": "p",
-      "text": "That is 9 double rolls instead of 7, for the same walls. The room is the same size and the paper is the same. The only change is how much of each roll you can actually use. The difference between the two orders is exactly 2 double rolls (9 minus 7)."
-    },
-    {
-      "type": "h2",
-      "text": "Single rolls vs double rolls"
-    },
-    {
-      "type": "p",
-      "text": "Wallpaper is sold in single rolls, and some brands also sell double rolls. A double roll holds twice the length of paper of a single roll. The calculator gives you both numbers, so you can compare them with the product you choose."
-    },
-    {
-      "type": "p",
-      "text": "For the plain paper example, that is 13 single rolls or 7 double rolls. For the 21 in repeat example, that is 18 single rolls or 9 double rolls. If your paper is sold only in singles, use the single roll count. Sizing and naming can differ between brands, so read the product listing before you order."
-    },
-    {
-      "type": "h2",
-      "text": "Common mistakes to avoid"
+      "text": "Three numbers you need first"
     },
     {
       "type": "ul",
       "items": [
-        "Skipping the pattern repeat. Look at the label or the product page. If you do not know the repeat, the roll count can change a lot, as the 10x12 example shows.",
-        "Leaving out doors and windows. Enter every door and window you have, because the calculator subtracts their area from the wall area. Leaving them out makes the wall area larger and the order bigger than you may need.",
-        "Ordering exactly the number of rolls with no spare. A spare roll helps if you make a mistake while hanging, and it helps if the dye lot changes before you need more.",
-        "Trusting the number without checking the label. Check the usable coverage printed on your product label, because products differ. If the label gives a different coverage per roll, divide the wall area by that number and round up."
+        "The wall area to cover: the distance around the room times the wall height, minus doors and windows. The calculator takes off 20 sq ft for each standard door or window, the same allowance Sherwin-Williams uses.",
+        "The pattern repeat: the vertical distance before the design starts over. Sherwin-Williams says it is printed on the back of each sample book page and on most in-stock rolls, and that it can range from 0 to 23 inches.",
+        "How the paper is sold. Sherwin-Williams notes that wallpaper is priced in single rolls but is available only in double or triple rolls."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Usable yield by pattern repeat"
+    },
+    {
+      "type": "p",
+      "text": "Sherwin-Williams says a single roll contains 25 usable square feet regardless of width, and then reduces that figure for longer repeats. Here are its yield bands, with what each gives for a 10 by 12 foot room with 8 foot walls, one door and one window (312 sq ft of wall after openings):"
+    },
+    {
+      "type": "table",
+      "caption": "Usable yield per single roll (Sherwin-Williams) and the order for a 10x12 room",
+      "head": [
+        "Pattern repeat",
+        "Usable yield per single roll",
+        "Single rolls",
+        "Double rolls"
+      ],
+      "rows": [
+        [
+          "0 to 6 in (example: 0)",
+          "25 sq ft",
+          "13",
+          "7"
+        ],
+        [
+          "7 to 12 in (example: 9)",
+          "22 sq ft",
+          "15",
+          "8"
+        ],
+        [
+          "13 to 18 in (example: 15)",
+          "20 sq ft",
+          "16",
+          "8"
+        ],
+        [
+          "19 to 23 in (example: 21)",
+          "18 sq ft",
+          "18",
+          "9"
+        ]
       ]
     },
     {
       "type": "p",
-      "text": "If you are also planning paint for the same room, the [Paint Calculator](/paint-calculator) can estimate that as well. For a broader look at room measurements, see [How to Calculate Square Footage of a Room (With Example)](/blog/how-to-calculate-square-footage-of-a-room)."
+      "text": "The room never changes, yet the order runs from 7 to 9 double rolls. For repeats longer than 23 inches the calculator stops and asks you to use the yield printed on the wallpaper label, because the bands above no longer apply."
+    },
+    {
+      "type": "h2",
+      "text": "Example 1: plain paper versus a 21 inch repeat"
+    },
+    {
+      "type": "p",
+      "text": "The 10x12 room has (10 + 12) x 2 x 8 = 352 sq ft of wall. The door and window take off 40 sq ft, leaving 312 sq ft."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Plain paper or a repeat under 6 inches: 312 divided by 25, rounded up, is 13 single rolls. Rolls come in pairs, so that is 7 double rolls.",
+        "A 21 inch repeat: 312 divided by 18, rounded up, is 18 single rolls, which is 9 double rolls."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That is 2 more double rolls for the same walls, purely because more of each roll is lost matching the design. If you are choosing between two papers and the budget is tight, compare them at their actual repeats rather than by price per roll alone."
+    },
+    {
+      "type": "h2",
+      "text": "Example 2: the Sherwin-Williams worked example"
+    },
+    {
+      "type": "p",
+      "text": "Sherwin-Williams' own guide uses a 12 by 15 foot room with an 8 foot ceiling, one door, two windows and a 15 inch repeat. Wall area is 432 sq ft, openings take off 60 sq ft, and 372 sq ft remains. At 20 sq ft per single roll that is 18.6 rolls."
+    },
+    {
+      "type": "p",
+      "text": "The calculator rounds that up to 19 single rolls and 10 double rolls. Sherwin-Williams writes the answer as 20 single rolls, then 10 double rolls, or 7 if the paper is sold only in triple rolls. The two methods agree on the doubles, which is what you would actually order. If your paper comes in triple rolls, divide the single-roll count by three and round up."
+    },
+    {
+      "type": "h2",
+      "text": "Single, double and triple rolls"
+    },
+    {
+      "type": "p",
+      "text": "This is the most common ordering mix-up. Prices are often quoted per single roll, but the paper ships as double rolls (and sometimes triples). If a product page says a pattern needs 13 rolls, check whether it means single rolls. Ordering 13 double rolls would be almost twice what the 10x12 example needs. The calculator shows both counts so you can match the one the seller uses."
+    },
+    {
+      "type": "h2",
+      "text": "Match type and trimming"
+    },
+    {
+      "type": "p",
+      "text": "York Wallcoverings' installation guide says to account for the paper's pattern repeat and match, whether random, straight across or drop match. Random-match papers have no design to line up, so less is wasted at each seam. Straight and drop matches have to be aligned on every strip. The calculator's yield depends on the repeat length you enter, not on the match type, so if the paper is a drop match with a long repeat, treat the result as a minimum."
+    },
+    {
+      "type": "p",
+      "text": "York also recommends cutting each strip about 4 inches longer than the wall height, roughly 2 inches at the ceiling and 2 at the baseboard, for trimming. On tall walls, or rooms with sloped ceilings, each strip uses more of the roll and leaves different offcuts, so check the strip count by hand or ask the seller to review your measurements."
+    },
+    {
+      "type": "h2",
+      "text": "Batch and run numbers"
+    },
+    {
+      "type": "p",
+      "text": "Sherwin-Williams advises checking the run numbers, lot numbers or run codes on each roll and making sure they are the same, because wallpaper is printed in large batches and the color can vary slightly but noticeably between them. It also suggests buying an extra roll so you do not run out and have paper on hand to patch later. A roll from the same run is far easier to blend in than one bought months afterward."
+    },
+    {
+      "type": "h2",
+      "text": "Buy more when"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The repeat is long, or the paper is a drop match.",
+        "The room has many windows, corners, built-ins or short strips above and below openings, which produce offcuts that are hard to reuse.",
+        "The walls are taller than standard, or the ceiling slopes.",
+        "You are hanging wallpaper for the first time and expect a miscut or two.",
+        "You want a patch roll from the same run. Buy it with the original order."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Ignoring the pattern repeat. In the 10x12 example it changes the order by 2 double rolls.",
+        "Confusing single and double rolls, especially when the price is shown per single roll.",
+        "Leaving out doors and windows, which makes the order bigger than it needs to be, or counting a large opening as standard when it is much bigger.",
+        "Buying rolls from different runs, or adding a roll later without checking the run number.",
+        "Trusting a general yield when the label lists its own usable coverage. Use the label figure when there is one."
+      ]
     },
     {
       "type": "h2",
@@ -128,31 +238,27 @@
     },
     {
       "type": "p",
-      "text": "The calculator uses the length and width of the room and the wall height, so you do not need to measure each wall. Enter the room dimensions and count every door and window. If your room has an unusual shape, such as an alcove, measure the walls and add them up before using the calculator."
+      "text": "Not for a rectangular room. Enter the room length, width and wall height and count the doors and windows. For alcoves or odd shapes, measure each wall and add them before you estimate. [How to calculate square footage of a room](/blog/how-to-calculate-square-footage-of-a-room) covers the method."
     },
     {
       "type": "h3",
-      "text": "Should I buy extra wallpaper?"
+      "text": "Does the calculator cover an accent wall?"
     },
     {
       "type": "p",
-      "text": "Many people buy a spare roll, especially with a pattern. Keep the receipt and the lot number, because a later reorder may not match exactly."
+      "text": "It works from room dimensions. For a single wall, the simplest approach is to work out that wall's area, subtract any openings and divide by the usable yield for your repeat, then round up."
     },
     {
       "type": "h3",
-      "text": "Does the calculator work for any room size?"
+      "text": "What if I am also painting the room?"
     },
     {
       "type": "p",
-      "text": "Yes, as long as you enter the correct length, width, wall height, doors and windows. Use your own measurements, not the example numbers in this post."
-    },
-    {
-      "type": "h3",
-      "text": "What if my wallpaper label gives a different coverage?"
+      "text": "Estimate paint separately with the [Paint Calculator](/paint-calculator); it uses the same wall area method."
     },
     {
       "type": "p",
-      "text": "Use the coverage printed on your product label, because products differ. Divide the wall area by that coverage and round up. If you are unsure, ask the seller at the store for help."
+      "text": "Before you order, check the pattern repeat, roll size and usable coverage printed on the product label or the manufacturer's listing, and make sure every roll carries the same run number."
     }
   ]
 }

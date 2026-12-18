@@ -1,13 +1,18 @@
 {
   "slug": "how-much-laminate-flooring-12x14-room",
-  "title": "How Much Laminate Flooring Do I Need for a 12x14 Room?",
-  "description": "A 12x14 room needs 9 boxes of laminate with a straight layout (7% extra) or 10 boxes on a diagonal (15% extra), at 20 sq ft per box. Here's how the count works.",
+  "title": "Laminate Flooring for a 12x14 Room: Waste, Box Rounding and Spares",
+  "description": "Box counts for laminate in a 12x14 room, straight or diagonal, and how box coverage, acclimation, expansion gaps and spare cartons shape the order.",
   "published": "2026-11-04",
+  "updated": "2026-12-18",
   "relatedTool": "flooring-calculator",
   "sources": [
     {
-      "title": "Lowe's: How to calculate the correct footage when purchasing flooring",
+      "title": "Lowe's (Mullican Flooring): How to calculate the correct footage when purchasing flooring",
       "url": "https://pdf.lowes.com/productdocuments/3f70b1c9-8ab7-4125-a2e7-9a3d080d2861/08130541.pdf"
+    },
+    {
+      "title": "Pergo laminate flooring installation guide (version 07.2026)",
+      "url": "https://cdn2.pergo.com/-/media/imported%20assets/flooring/2/2/d/pginstallationlmpenpdf293245.ashx"
     }
   ],
   "calculations": [
@@ -28,88 +33,185 @@
         "sqFtPerBox": 20,
         "layout": "diagonal"
       }
+    },
+    {
+      "calculator": "flooring-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 14,
+        "sqFtPerBox": 17.5,
+        "layout": "straight"
+      }
+    },
+    {
+      "calculator": "flooring-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 14,
+        "sqFtPerBox": 17.5,
+        "layout": "diagonal"
+      }
+    },
+    {
+      "calculator": "flooring-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 14,
+        "sqFtPerBox": 23.4,
+        "layout": "straight"
+      }
+    },
+    {
+      "calculator": "flooring-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 14,
+        "sqFtPerBox": 23.4,
+        "layout": "diagonal"
+      }
+    },
+    {
+      "calculator": "flooring-calculator",
+      "input": {
+        "lengthFt": 12,
+        "widthFt": 14,
+        "sqFtPerBox": 20,
+        "layout": "custom",
+        "wastePct": 5
+      }
     }
   ],
   "body": [
     {
       "type": "p",
-      "text": "A 12x14 room needs 9 boxes of laminate flooring for a straight layout with 7% extra, or 10 boxes for a diagonal layout with 15% extra, if each box covers 20 sq ft. You can run the same numbers for your own room with the [Flooring Calculator](/flooring-calculator). The steps below show how the result is reached."
+      "text": "A 12 by 14 ft room is 168 sq ft of floor. With boxes that cover 20 sq ft each, the [Flooring Calculator](/flooring-calculator) says to buy 9 boxes for a straight layout with 7% extra, or 10 boxes for a diagonal layout with 15% extra. Those two numbers are a starting point. The box coverage on the product you pick, how close the rounding cuts it, and whether you keep spare cartons all change what you should actually carry home."
     },
     {
       "type": "h2",
-      "text": "How the calculation works"
+      "text": "Where the waste percentages come from"
     },
     {
       "type": "p",
-      "text": "Laminate, hardwood and vinyl plank are all sold by the box, and each box covers a set number of square feet. The calculator uses three steps:"
+      "text": "The calculator's 7% and 15% settings follow a flooring guide from Mullican Flooring that Lowe's hosts on its site. It says to add about 5% to the total square footage typically, describes the room-times-5-to-7% calculation, and recommends 10 to 15% when the boards run on a diagonal, because angled cuts at the walls are larger. The calculator uses the high end of each range. That guide was written for hardwood, but the reasoning applies to any plank sold by the box: straight rows lose a short piece at the end of each row, while diagonal rows lose a triangle at every wall."
     },
     {
-      "type": "ol",
-      "items": [
-        "Find the floor area. Multiply the room length by the room width. A 12 ft by 14 ft room is 168 sq ft.",
-        "Add the extra for cuts and waste. A straight layout adds 7%, and a diagonal layout adds 15%.",
-        "Divide the total by the coverage printed on one box, then round up to a whole box. In this example, each box covers 20 sq ft."
-      ]
+      "type": "p",
+      "text": "Manufacturers do not all give the same figure, and some laminate guides do not give one at all. Pergo's current laminate installation guide, for example, covers acclimation, expansion gaps and layout but does not state a waste percentage. If the instructions for your product name a figure, use it with the calculator's custom setting."
     },
     {
       "type": "h2",
-      "text": "Worked example: straight versus diagonal"
-    },
-    {
-      "type": "p",
-      "text": "Here is the same 12x14 room with the same 20 sq ft box, compared across the two layouts."
+      "text": "Worked example 1: straight versus diagonal"
     },
     {
       "type": "ul",
       "items": [
-        "Straight layout (7% extra): 168 sq ft of floor plus 7% extra comes to 179.8 sq ft of flooring. That means you should buy 9 boxes.",
-        "Diagonal layout (15% extra): 168 sq ft of floor plus 15% extra comes to 193.2 sq ft of flooring. That means you should buy 10 boxes."
+        "Straight layout, 7% extra: 168 sq ft becomes 179.8 sq ft. At 20 sq ft per box that is 8.99 boxes, so you buy 9 boxes.",
+        "Diagonal layout, 15% extra: 168 sq ft becomes 193.2 sq ft. Nine boxes would cover only 180 sq ft, so you buy 10 boxes."
       ]
     },
     {
       "type": "p",
-      "text": "The diagonal layout needs one more box. Nine boxes cover 180 sq ft, which is not enough for the 193.2 sq ft the diagonal layout calls for. Diagonal rows create more angled cuts along the walls, so the calculator adds a larger allowance for them."
+      "text": "Look closely at the straight case. Nine boxes cover 180 sq ft and the target is 179.8 sq ft, so the rounding leaves just 0.2 sq ft spare. The 7% allowance is still there, but nothing on top of it. If you break one plank during installation, open a box with a damaged board, or misjudge a cut, the allowance is all you have. That is the kind of result where buying one more box is usually cheap insurance."
+    },
+    {
+      "type": "p",
+      "text": "For comparison, the lower 5% end of the Mullican range gives 176.4 sq ft, which is still 9 boxes. On this room, moving between 5% and 7% makes no difference to the order. Moving to a diagonal layout does."
     },
     {
       "type": "h2",
-      "text": "Why the extra matters"
+      "text": "Worked example 2: the same room with different boxes"
     },
     {
       "type": "p",
-      "text": "The extra percentage covers the pieces you cut at the walls, around doorways and at the end of each row, plus any boards that crack during installation and cannot be reused. Offcuts from one row can sometimes start the next row, but some material is always lost to waste."
+      "text": "Box coverage varies a lot between products, because plank sizes and the number of planks per carton vary. The table runs the 12 x 14 room with three example coverages. Your product's figure will be printed on the box or the product page."
+    },
+    {
+      "type": "table",
+      "caption": "Boxes to buy for a 12x14 room (168 sq ft) by box coverage and layout",
+      "head": [
+        "Coverage per box",
+        "Straight (7%): 179.8 sq ft",
+        "Diagonal (15%): 193.2 sq ft"
+      ],
+      "rows": [
+        [
+          "17.5 sq ft",
+          "11 boxes",
+          "12 boxes"
+        ],
+        [
+          "20 sq ft",
+          "9 boxes",
+          "10 boxes"
+        ],
+        [
+          "23.4 sq ft",
+          "8 boxes",
+          "9 boxes"
+        ]
+      ]
     },
     {
       "type": "p",
-      "text": "If you skip the extra and buy exactly the floor area divided by the box coverage, you will almost always come up short partway through the job. Running out in the middle of a room is harder to fix than buying one more box up front, especially if the color varies between production runs."
+      "text": "Two things stand out. First, the price per box is meaningless on its own; compare price per square foot, or the total for the boxes you would actually need. Second, the rounding works differently for each size. At 17.5 sq ft per box, 11 boxes cover 192.5 sq ft for a straight layout, leaving a comfortable margin. At 20 sq ft per box, 9 boxes leave almost none. The calculator always rounds up to a whole box, but how much slack that rounding gives you depends on the product."
     },
     {
       "type": "h2",
-      "text": "Check the box label before you buy"
+      "text": "Acclimation and expansion gaps, as they affect buying"
     },
     {
       "type": "p",
-      "text": "The calculator uses 20 sq ft per box because that is the coverage for this example. Products differ. Coverage varies between laminate brands and product lines, so check the coverage or yield printed on the label of the box you plan to buy. Enter that number into the calculator, because a different coverage figure changes the box count."
+      "text": "Laminate needs time in the room before it goes down. Pergo's guide says to acclimatize the unopened boxes on a flat surface in the installation area, and its conditions table says that for a floating floor the room should be kept at 15 to 25°C (59 to 77°F) and 30 to 85% relative humidity from 48 hours before installation until 24 hours after. It also says boxes should be stored and moved flat and never stored upright. For buying, that means getting every box home at the same time, so they acclimate together, and having a flat spot to stack them. A box picked up later to finish the job has not had the same time in the room."
     },
     {
       "type": "p",
-      "text": "Measure the length and width of the room in feet, to the nearest inch if you can. Measure at the widest points and include closets, alcoves and other openings that will receive flooring."
+      "text": "The same guide sets an expansion gap at the walls of 1 mm per meter of floor width, with a minimum of 8 mm, about 5/16 in, for a floating floor. You do not subtract that gap from your square footage; it is small, and it is hidden under baseboard or trim. What it does change is the shopping list: you need trim that is wide enough to cover the gap, and Pergo lists L-, U- and T-shaped rooms and every doorway among the places that need an intermediate T-profile, a transition strip. Count your doorways before you leave the store."
     },
     {
       "type": "h2",
-      "text": "Pitfalls to avoid"
+      "text": "Spare boxes"
+    },
+    {
+      "type": "p",
+      "text": "The Mullican guide recommends buying 1 to 2 additional cartons to keep for repairs if boards are later damaged by water leaks or other problems. Pergo's guide says to keep at least one box label, your purchase receipt and a photo of the codes on the underside of one panel. Both point the same way: products and colors change, and matching a floor years later is much easier with a few spare planks from the original batch and the codes that identify them."
+    },
+    {
+      "type": "h2",
+      "text": "Buy more when..."
     },
     {
       "type": "ul",
       "items": [
-        "Measuring only the open part of the room and forgetting closets or alcoves that will get flooring.",
-        "Using the box count from one product with the coverage figure from another.",
-        "Choosing the straight layout extra when you actually plan a diagonal install.",
-        "Buying exactly the calculated number with nothing to spare for repairs."
+        "The rounding leaves less than a few square feet beyond the allowance, as with 9 boxes of 20 sq ft here.",
+        "You are laying a diagonal or herringbone-style pattern, or the room has many corners, closets and doorways.",
+        "The product is a character or lower grade and you expect to cull planks you do not like; the Mullican guide says to allow a higher percentage for those grades.",
+        "You want repair stock. One to two extra cartons is the range Mullican gives.",
+        "The product line could be discontinued or the color may vary between production runs.",
+        "You cannot easily return to the same store, or returns of opened boxes are not accepted."
       ]
     },
     {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Forgetting closets, alcoves and the strip into each doorway. Measure them as extra rectangles; [Measuring Room Square Footage](/blog/how-to-calculate-square-footage-of-a-room) covers how.",
+        "Using the straight-layout allowance for a diagonal install.",
+        "Mixing up figures from two products, such as the price of one and the box coverage of another.",
+        "Buying the last few boxes on a later trip, so they do not acclimate with the rest and may come from a different batch.",
+        "Laying planks from one box at a time. Pergo says to unpack panels from several boxes and mix them to avoid repeating patterns and colors next to each other.",
+        "Subtracting the expansion gap from the area. It is covered by trim, so measure wall to wall."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Product differences that change the order"
+    },
+    {
       "type": "p",
-      "text": "If you are also painting the room, the [How Much Paint for a 12x12 Room?](/blog/how-much-paint-for-a-12x12-room) guide covers that calculation in the same step-by-step way."
+      "text": "Box coverage is the biggest one, as the table shows. Plank length also matters: longer planks can leave longer offcuts at the end of each row, which may or may not be reusable to start the next row depending on the product's minimum end-piece length. Some floors are sold with an attached underlayment and some need it bought separately, which changes the shopping list but not the box count. And installation method matters: Pergo's guide says a floating floor must stay floating, with no kitchens, built-in closets or other fixed objects installed on top, so you measure only the open floor around fixed cabinets."
     },
     {
       "type": "h2",
@@ -117,11 +219,11 @@
     },
     {
       "type": "h3",
-      "text": "Should I always buy the 7% extra?"
+      "text": "Should I always use the 7% setting?"
     },
     {
       "type": "p",
-      "text": "The 7% figure is the straight-layout setting in the calculator. If you plan a diagonal layout, use the 15% setting instead. Choose the layout you will actually install, and enter your own room measurements into the [Flooring Calculator](/flooring-calculator)."
+      "text": "Use 7% for straight rows and 15% for diagonal, unless your product's instructions give a different figure. Then use the custom setting in the [Flooring Calculator](/flooring-calculator) with that number."
     },
     {
       "type": "h3",
@@ -129,15 +231,19 @@
     },
     {
       "type": "p",
-      "text": "Yes. The formula is the same for laminate, hardwood and vinyl plank: floor area times (1 plus the extra), divided by the coverage per box, rounded up. Use the coverage printed on the label of the product you are buying."
+      "text": "Yes. The math is the same for any boxed plank: floor area times the allowance, divided by the coverage per box, rounded up."
     },
     {
       "type": "h3",
-      "text": "What if my room is not a simple rectangle?"
+      "text": "Can I return the spare box?"
     },
     {
       "type": "p",
-      "text": "Sketch the room and split it into rectangles. Measure the length and width of each part, and enter those measurements into the calculator. Check the coverage on the label before you buy, and plan your layout for the whole room rather than each piece on its own."
+      "text": "That depends on the store's policy for unopened boxes. Ask before you buy, and if you plan to keep one for repairs, keep it sealed and stored flat."
+    },
+    {
+      "type": "p",
+      "text": "Check the coverage printed on the box and the manufacturer's installation guide for your product before you buy. Coverage, acclimation time and gap sizes differ from brand to brand."
     }
   ]
 }

@@ -1,13 +1,18 @@
 {
   "slug": "how-to-calculate-square-footage-of-a-room",
-  "title": "How to Calculate Square Footage of a Room (With Example)",
-  "description": "Multiply length by width to get a room's square footage. A 12 ft x 14 ft room is 168 sq ft. Learn L-shaped rooms, inches to feet, and sq yd and m² conversions.",
+  "title": "Measuring Room Square Footage: L-Shapes, Closets and Bay Windows",
+  "description": "Split an odd-shaped room into rectangles, decide what counts as floor, and know when a product is sold by floor area, wall area or square yards.",
   "published": "2026-11-08",
+  "updated": "2026-12-18",
   "relatedTool": "square-footage-calculator",
   "sources": [
     {
       "title": "NIST Guide to the SI, Appendix B.8: Factors for units listed alphabetically",
       "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "title": "Pergo laminate flooring installation guide (version 07.2026)",
+      "url": "https://cdn2.pergo.com/-/media/imported%20assets/flooring/2/2/d/pginstallationlmpenpdf293245.ashx"
     }
   ],
   "calculations": [
@@ -18,143 +23,237 @@
         "lengthFt": 12,
         "widthFt": 14
       }
+    },
+    {
+      "calculator": "square-footage-calculator",
+      "input": {
+        "shape": "rectangle",
+        "lengthFt": 10,
+        "widthFt": 12
+      }
+    },
+    {
+      "calculator": "square-footage-calculator",
+      "input": {
+        "shape": "rectangle",
+        "lengthFt": 6,
+        "widthFt": 8
+      }
+    },
+    {
+      "calculator": "square-footage-calculator",
+      "input": {
+        "shape": "rectangle",
+        "lengthFt": 2.5,
+        "widthFt": 6
+      }
+    },
+    {
+      "calculator": "square-footage-calculator",
+      "input": {
+        "shape": "rectangle",
+        "lengthFt": 4,
+        "widthFt": 2
+      }
+    },
+    {
+      "calculator": "square-footage-calculator",
+      "input": {
+        "shape": "triangle",
+        "baseFt": 2,
+        "heightFt": 2
+      }
+    },
+    {
+      "calculator": "square-footage-calculator",
+      "input": {
+        "shape": "rectangle",
+        "lengthFt": 12.5,
+        "widthFt": 14.25
+      }
     }
   ],
   "body": [
     {
       "type": "p",
-      "text": "To calculate the square footage of a room, measure the length and width in feet and multiply them together. A room that is 12 ft by 14 ft has an area of 168 sq ft. You can check your own numbers with the [Square Footage Calculator](/square-footage-calculator), but the math is simple enough to do by hand."
+      "text": "Multiply the length by the width, both in feet. A 12 ft by 14 ft room is 168 sq ft. That part is easy. The harder part is everything a plain rectangle leaves out: the closet, the bay window, the jog where a hallway meets the room, and the question of whether the product you are buying is sold by floor area at all. This guide covers those decisions. For the arithmetic on each piece, the [Square Footage Calculator](/square-footage-calculator) handles rectangles, triangles and circles."
     },
     {
       "type": "h2",
-      "text": "The basic formula for a rectangular room"
+      "text": "Sketch first, then measure"
     },
     {
       "type": "p",
-      "text": "Most rooms are rectangles or close enough to treat as one. The formula is length x width, and the answer is in square feet because you multiplied feet by feet."
+      "text": "Before you pick up the tape, draw the room from above on a sheet of paper. It does not need to be to scale. Mark every closet, bay, alcove, doorway and wall jog. Then draw straight lines that cut the shape into rectangles, with the odd triangle where a wall runs at an angle. The rule is simple: every part of the floor belongs to exactly one piece. If a strip sits in two pieces you count it twice, and if it sits in none you come up short."
     },
     {
       "type": "ol",
       "items": [
-        "Measure the length of the room in feet, wall to wall.",
-        "Measure the width of the room in feet, along the adjoining wall.",
-        "Multiply the two numbers together."
+        "Measure each piece wall to wall at floor level. Furniture and baseboard heaters make waist-height readings unreliable.",
+        "Measure each direction in two places, near both ends of the wall. Old houses are rarely square, and the two readings can differ.",
+        "Keep the larger of the two readings for ordering. A slightly generous number costs a little material; a short one can stop the job.",
+        "Write down feet and inches exactly as the tape shows them. Convert to decimal feet later, at the desk.",
+        "Label each piece on the sketch with its two dimensions and, once you have it, its area."
       ]
     },
     {
+      "type": "h2",
+      "text": "Example 1: a plain 12 x 14 room"
+    },
+    {
       "type": "p",
-      "text": "For a room that is 12 ft long and 14 ft wide, you multiply 12 by 14 and get 168 sq ft. That figure is the floor area, and it is the starting point for almost every material estimate: flooring, tile, underlayment, and more."
+      "text": "Length times width: 12 x 14 = 168 sq ft. To get square yards, divide by 9, because a square yard is 3 ft by 3 ft. That gives 18.67 sq yd. For square meters, multiply square feet by 0.09290304, the factor NIST lists for converting square feet to square meters. The same room is 15.61 m². You need the square-yard figure when carpet is priced by the yard, and the metric figure when a product sheet only gives coverage in square meters."
     },
     {
       "type": "h2",
-      "text": "How to measure the room correctly"
+      "text": "Example 2: an L-shaped room"
     },
     {
       "type": "p",
-      "text": "Use a tape measure and measure from wall to wall at floor level. Write the numbers down as you go instead of trusting memory."
+      "text": "Picture an L-shaped living area that splits cleanly into two rectangles: a 10 ft by 12 ft main section and a 6 ft by 8 ft wing. The main section is 120 sq ft and the wing is 48 sq ft, so the room totals 168 sq ft."
+    },
+    {
+      "type": "p",
+      "text": "That is the same total as the plain room in Example 1, but the two rooms will not use the same amount of material in practice. The L has more wall length, an inside corner and a seam line where the two pieces meet. Plank and tile layouts generate more short offcuts in shapes like this, so the waste allowance matters more than it does in a plain box. Some flooring makers also treat irregular rooms differently. Pergo's current laminate installation guide lists L-, U- and T-shaped rooms, and every doorway, among the places that need an intermediate T-profile, so an L-shaped room can mean buying a transition strip as well as boards."
+    },
+    {
+      "type": "p",
+      "text": "There is a second way to handle an L: measure the big rectangle around the whole shape, then subtract the missing corner. Use whichever method needs fewer measurements in your room. Both should give the same total, and running both is a good check on your sketch."
+    },
+    {
+      "type": "h2",
+      "text": "Example 3: a room with a closet and a bay"
+    },
+    {
+      "type": "p",
+      "text": "Now take the 12 x 14 room and add two features that often get forgotten."
     },
     {
       "type": "ul",
       "items": [
-        "Measure at the floor, not at the ceiling or at chair-rail height. Walls are not always perfectly straight.",
-        "If two opposite walls give slightly different numbers, measure both and use the larger one, or measure through the middle of the room.",
-        "Measure to the wall surface. Do not subtract for baseboards unless you want a very tight number.",
-        "Take every measurement twice. A one-foot slip changes the answer more than most people expect."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Converting inches to feet"
-    },
-    {
-      "type": "p",
-      "text": "Tape measures often give you feet and inches. The formula needs a single number in feet, so convert the inches first: divide the inches by 12 and add the result to the whole feet."
-    },
-    {
-      "type": "p",
-      "text": "For example, a measurement of 12 feet and 6 inches means 6 divided by 12, which is half a foot, so you add that half foot to the 12 whole feet. Do this for both the length and the width, then multiply as usual. A common mistake is to write the inches as a decimal directly after the feet, as if 6 inches were 0.6 of a foot. That is wrong because there are 12 inches in a foot, not 10."
-    },
-    {
-      "type": "p",
-      "text": "If you would rather work entirely in inches, multiply length by width in inches and divide the result by 144, since one square foot is 12 in x 12 in. Either method gives the same answer when done carefully."
-    },
-    {
-      "type": "h2",
-      "text": "What if the room is not a simple rectangle?"
-    },
-    {
-      "type": "p",
-      "text": "L-shaped rooms, rooms with a bump-out, and open floor plans are common. The trick is to split the room into rectangles, find the area of each one, and add them up."
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Sketch the room on paper and draw lines that divide it into rectangles. An L-shape splits into two rectangles.",
-        "Label the length and width of each rectangle in feet.",
-        "Multiply length by width for each rectangle separately.",
-        "Add the areas together to get the total square footage."
+        "A reach-in closet, 2.5 ft deep and 6 ft wide, that will get the same flooring. Measured as its own rectangle, it is 15 sq ft.",
+        "An angled bay window that bumps out 2 ft. The back wall of the bay is 4 ft wide and the opening into the room is 8 ft wide. Split it into a center rectangle, 4 ft by 2 ft, which is 8 sq ft, plus a triangle on each side with a 2 ft base and 2 ft height. Each triangle is 2 sq ft, so the bay adds 12 sq ft."
       ]
     },
     {
       "type": "p",
-      "text": "You can also work the other way around for rooms with a missing corner: calculate the area of the big surrounding rectangle, then subtract the area of the notch. Both approaches give the same total, so pick whichever needs fewer measurements for your layout."
-    },
-    {
-      "type": "p",
-      "text": "Be careful not to count any overlap twice. When you draw your dividing line, every part of the floor should belong to exactly one rectangle. For triangular or round areas, the [Square Footage Calculator](/square-footage-calculator) also handles those shapes."
+      "text": "The total is 168 + 15 + 12 = 195 sq ft, or 21.67 sq yd. Leaving out the closet and the bay would have understated the floor by 27 sq ft, more than one 20 sq ft box, the coverage the [Flooring Calculator](/flooring-calculator) uses in its default example. If your bay is a curved bow window instead, the calculator's circle option can give you the area of a full circle, and half of it is a fair estimate for a half-round bay."
     },
     {
       "type": "h2",
-      "text": "Converting to square yards and square meters"
+      "text": "Example 4: feet and inches"
     },
     {
       "type": "p",
-      "text": "Some materials, like carpet, are priced or sold by the square yard, and product specs outside the US often use square meters. Both conversions start from your square footage."
+      "text": "Suppose the tape reads 12 ft 6 in one way and 14 ft 3 in the other. Divide the inches by 12 before you multiply: 6 in is 0.5 ft and 3 in is 0.25 ft. So the room is 12.5 ft by 14.25 ft, which comes to 178.13 sq ft."
+    },
+    {
+      "type": "p",
+      "text": "The common slip is to type the inches straight in as decimals, as 12.6 by 14.3. That gives about 180.18 sq ft, which is wrong because there are 12 inches in a foot, not 10. The error grows with larger inch readings: 11 inches is 0.92 ft, not 0.11 ft. If you prefer, you can multiply in inches and divide the result by 144, since one square foot is 12 in by 12 in."
+    },
+    {
+      "type": "h2",
+      "text": "What counts as floor area"
+    },
+    {
+      "type": "p",
+      "text": "The calculator will give you the area of any shape you enter. Deciding which shapes to enter is up to you. The table below covers the usual cases for a flooring order."
+    },
+    {
+      "type": "table",
+      "caption": "Room features and whether they belong in a flooring estimate",
+      "head": [
+        "Feature",
+        "Count it?",
+        "Why"
+      ],
+      "rows": [
+        [
+          "Closet that gets the same floor",
+          "Yes, as its own rectangle",
+          "You will buy and cut material for it."
+        ],
+        [
+          "Closet keeping its old floor",
+          "No",
+          "No new material goes there."
+        ],
+        [
+          "Bay or bump-out with a floor at room level",
+          "Yes, as rectangles and triangles",
+          "The new floor runs into it."
+        ],
+        [
+          "Bay window with a built-in seat",
+          "No, for flooring",
+          "The seat covers the floor. Its walls still count for paint."
+        ],
+        [
+          "Built-in cabinets or an island",
+          "Usually no",
+          "Many floating floors are laid around fixed cabinets, not under them. Pergo's guide says not to install kitchens or built-in closets on top of a floating floor."
+        ],
+        [
+          "Fireplace hearth",
+          "No",
+          "The hearth stays; the floor stops at its edge."
+        ],
+        [
+          "Doorway opening",
+          "Yes, to the transition point",
+          "A strip of floor runs into the opening up to the threshold or transition."
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Floor area, wall area and square yards are different numbers"
+    },
+    {
+      "type": "p",
+      "text": "Flooring, tile and underlayment are bought by floor area. Paint and wallpaper are bought by wall area, which is the room's perimeter times the wall height. For the 12 x 14 room with 8 ft walls, the perimeter is 52 ft and the total wall area is 416 sq ft, about two and a half times the floor area. Using the floor number to buy paint is one of the most common ways people end up short. The [Paint Calculator](/paint-calculator) works from length, width and height instead and takes off an allowance for doors and windows."
+    },
+    {
+      "type": "p",
+      "text": "Closets and bays matter differently for the two. A bay adds only a little floor, but its three short walls add real wall area. A closet adds both floor and wall area if you paint inside it. Carpet adds a third variation: it may be priced per square foot or per square yard, so check which one the quote uses before you compare prices, and divide square feet by 9 when you need yards."
+    },
+    {
+      "type": "h2",
+      "text": "Buy more when..."
     },
     {
       "type": "ul",
       "items": [
-        "Square yards: divide square feet by 9, because a square yard is 3 ft x 3 ft.",
-        "Square meters: multiply square feet by 0.0929."
+        "The room has several jogs, closets or a bay. Small pieces produce more offcuts than one big rectangle of the same area.",
+        "Your two readings for the same wall disagree. Order from the larger one, and treat the gap as a sign the room is out of square, which adds cutting along the walls.",
+        "You plan a diagonal or patterned layout. Angled cuts at every wall use more material than a straight run.",
+        "The product is hard to match later. A future repair is easier if you bought from the same production run.",
+        "The final rounding leaves almost nothing spare. If the box count only just covers the area plus allowance, one miscut board puts you short."
       ]
     },
     {
-      "type": "p",
-      "text": "Our 12 ft by 14 ft room works out to 168 sq ft, which is 18.67 sq yd, or 15.61 m². If you plan to buy carpet by the yard or compare a metric product, those are the numbers to use."
-    },
-    {
       "type": "h2",
-      "text": "Turning square footage into a materials list"
-    },
-    {
-      "type": "p",
-      "text": "Square footage is only the first step. Almost every product needs some extra on top of the raw floor area for cuts, waste, or pattern matching, and that allowance depends on the material. Once you have your area, move on to the right estimator:"
+      "text": "Common mistakes"
     },
     {
       "type": "ul",
       "items": [
-        "Flooring: use the [Flooring Calculator](/flooring-calculator), or see [how much laminate flooring you need for a 12x14 room](/blog/how-much-laminate-flooring-12x14-room).",
-        "Tile: use the [Tile Calculator](/tile-calculator), or read [how much tile for a 5x8 bathroom](/blog/how-much-tile-for-5x8-bathroom).",
-        "Paint: the [Paint Calculator](/paint-calculator) works from wall dimensions rather than floor area, and [how much paint for a 12x12 room](/blog/how-much-paint-for-a-12x12-room) walks through an example."
+        "Typing inches as decimals, such as 6 inches as 0.6 ft instead of 0.5 ft.",
+        "Rounding each piece before adding them. Keep the full figures and round once, at the end.",
+        "Counting the overlap between two rectangles twice, or leaving a strip out of both.",
+        "Measuring around furniture at waist height instead of along the floor.",
+        "Taking dimensions from a floor plan. Plans may not show the finished room's real inside dimensions, so measure the room itself.",
+        "Using floor area to buy paint or wallpaper, which are sold by wall area.",
+        "Confusing square yards with linear yards when comparing carpet prices."
       ]
-    },
-    {
-      "type": "p",
-      "text": "Always check the coverage or yield printed on the product label before you buy, because boxes, bags, and cans differ from brand to brand. Use the calculator with your own measurements to get a number that fits your room, not someone else's."
     },
     {
       "type": "h2",
-      "text": "Common mistakes to avoid"
+      "text": "Product differences that change the number"
     },
     {
-      "type": "ul",
-      "items": [
-        "Mixing units: multiplying feet by inches gives a meaningless number. Convert everything to feet first.",
-        "Writing feet and inches as a decimal, such as treating 6 inches as 0.6 foot instead of half a foot.",
-        "Forgetting closets, alcoves, or bump-outs that also need flooring.",
-        "Rounding too early. Keep the exact figures until the final answer.",
-        "Assuming the room is square. Measure both directions even if it looks like a perfect rectangle."
-      ]
+      "type": "p",
+      "text": "The square footage of a room is fixed, but how much of it you order depends on the product. Floating floors are often laid around fixed cabinets, so you measure the open floor only. Plank and tile products come in boxes with different coverage, so the same 195 sq ft can mean a different box count for each product, and you always round up to whole boxes. Carpet may be quoted in square yards. Paint is sold by the gallon against wall area, with coverage that varies by product. Once you have your area, the [Flooring Calculator](/flooring-calculator), [Tile Calculator](/tile-calculator) and [Paint Calculator](/paint-calculator) turn it into a quantity, and [Laminate Flooring for a 12x14 Room](/blog/how-much-laminate-flooring-12x14-room) walks through box rounding in detail."
     },
     {
       "type": "h2",
@@ -166,7 +265,7 @@
     },
     {
       "type": "p",
-      "text": "For a materials estimate, yes, if the closet will get the same flooring. Measure the closet as its own rectangle and add it to the room's area. If it will not be covered, leave it out."
+      "text": "For a materials order, yes, if the closet gets the same material. Measure it as its own rectangle and add it. If it keeps its existing floor, leave it out."
     },
     {
       "type": "h3",
@@ -174,23 +273,19 @@
     },
     {
       "type": "p",
-      "text": "Measure wall to wall at floor level. Baseboards cover the edge of the floor material, so the wall-to-wall number is the practical figure for ordering. Your product's extra allowance covers the small differences."
+      "text": "Measure wall to wall at floor level. Baseboard and trim cover the edge of most floors, so the wall-to-wall figure is the practical one for ordering."
     },
     {
       "type": "h3",
-      "text": "How do I convert square feet to square yards?"
+      "text": "How do I convert square feet to square yards or square meters?"
     },
     {
       "type": "p",
-      "text": "Divide the square feet by 9. A room of 168 sq ft comes to 18.67 sq yd. For square meters, multiply square feet by 0.0929, which gives 15.61 m² for the same room."
-    },
-    {
-      "type": "h3",
-      "text": "What if my walls are not perfectly straight?"
+      "text": "Divide square feet by 9 for square yards. Multiply by 0.09290304 for square meters. A 168 sq ft room is 18.67 sq yd or 15.61 m²."
     },
     {
       "type": "p",
-      "text": "Measure in a couple of places and use the larger number for ordering, so you do not come up short. For a quick check, you can also run your numbers through the [Square Footage Calculator](/square-footage-calculator)."
+      "text": "Whatever you buy, the coverage per box, roll or gallon is set by the manufacturer, so check the label on the box or can before you order and use that figure, not a general one."
     }
   ]
 }
