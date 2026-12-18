@@ -4,7 +4,15 @@ import { JsonLd } from "@/components/JsonLd";
 import { ToolCard } from "@/components/ToolCard";
 import { pageMetadata } from "@/lib/page-metadata";
 import { blogPath, getAllPosts } from "@/lib/blog";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL, TOOLS, TOOL_GROUPS } from "@/lib/site-config";
+import { CATEGORY_GUIDANCE } from "@/lib/home-content";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+  TOOLS,
+  TOOL_GROUPS,
+} from "@/lib/site-config";
 
 export const metadata = pageMetadata({ title: SITE_TITLE, description: SITE_DESCRIPTION, path: "/" });
 
@@ -34,11 +42,37 @@ export default function Home() {
           or public-agency figures, cited on each page. No sign-up required.
         </p>
       </div>
+      <section aria-labelledby="home-intro" className="flex max-w-3xl flex-col gap-3 leading-7 text-zinc-700 dark:text-zinc-300">
+        <h2 id="home-intro" className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
+          Buy the right amount the first time
+        </h2>
+        <p>
+          Running out halfway through a job means another trip to the store and, for paint or tile, a risk that
+          the new batch will not match. Buying far too much ties up money in leftovers. {SITE_NAME} is an
+          independent site with one purpose: to help you work out how much material a home or garden project
+          needs before you buy it.
+        </p>
+        <p>
+          Each calculator asks only for measurements you can take with a tape measure, plus the coverage or
+          yield printed on the product. It then shows the result, the formula behind it step by step, a worked
+          example and a table of common sizes, along with links to the manufacturer or public-agency figures it
+          is based on. Everything runs in your browser, and nothing you type is sent anywhere.
+        </p>
+        <p>
+          The results are estimates for planning a purchase. Products differ, so check the label on the product
+          you choose and use its figure where the calculator lets you.
+        </p>
+      </section>
       {TOOL_GROUPS.map((group) => (
         <section key={group.category} className="flex flex-col gap-4">
           <h2 className="text-sm font-semibold tracking-wide text-zinc-500 uppercase dark:text-zinc-400">
             {group.category}
           </h2>
+          <div className="flex max-w-3xl flex-col gap-3 leading-7 text-zinc-700 dark:text-zinc-300">
+            {CATEGORY_GUIDANCE[group.category].map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+          </div>
           <div className="grid gap-4 sm:grid-cols-2">
             {group.tools.map((tool) => (
               <ToolCard key={tool.slug} tool={tool} />
@@ -46,6 +80,25 @@ export default function Home() {
           </div>
         </section>
       ))}
+      <section aria-labelledby="home-numbers" className="flex max-w-3xl flex-col gap-3 leading-7 text-zinc-700 dark:text-zinc-300">
+        <h2 id="home-numbers" className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
+          How our numbers work
+        </h2>
+        <p>
+          Every calculator is a fixed formula written in code, with its constants taken from manufacturer data
+          sheets and public agencies such as university extension services and the U.S. Department of Energy.
+          Hand-worked examples are run as automated tests, so a change that alters a result is caught before it
+          reaches the site. The worked example and the table of common sizes on each page are computed from that
+          same code, and every number in our guides is re-checked against it each time the site is built.
+        </p>
+        <p>
+          The site covers material quantities only.{" "}
+          <Link href="/about" className="font-medium text-zinc-900 underline dark:text-zinc-50">
+            Read more about who runs {SITE_NAME}, where each figure comes from and how corrections are handled
+          </Link>
+          .
+        </p>
+      </section>
       {guides.length > 0 && (
         <section aria-labelledby="home-guides" className="flex flex-col gap-4">
           <h2

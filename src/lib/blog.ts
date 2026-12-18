@@ -17,7 +17,9 @@ export type BlogBlock =
   | { type: "h3"; text: string }
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] }
-  | { type: "code"; text: string; lang?: string };
+  | { type: "code"; text: string; lang?: string }
+  /** A simple data table. Every row has exactly as many cells as `head`; cells support inline segments. */
+  | { type: "table"; caption?: string; head: string[]; rows: string[][] };
 
 export type BlogPost = {
   slug: string;
@@ -82,6 +84,19 @@ export function validatePost(data: unknown, expectedSlug?: string): BlogPost {
         if (!isNonEmptyString(b.text)) fail(`body[${i}] code needs text`);
         if (b.lang !== undefined && typeof b.lang !== "string") fail(`body[${i}] code lang must be a string`);
         break;
+      case "table": {
+        if (b.caption !== undefined && !isNonEmptyString(b.caption)) fail(`body[${i}] table caption must be non-empty text`);
+        if (!Array.isArray(b.head) || b.head.length === 0 || !b.head.every(isNonEmptyString))
+          fail(`body[${i}] table needs a non-empty head of text cells`);
+        const width = (b.head as string[]).length;
+        if (!Array.isArray(b.rows) || b.rows.length === 0) fail(`body[${i}] table needs at least one row`);
+        for (const [j, row] of (b.rows as unknown[]).entries()) {
+          if (!Array.isArray(row) || row.length !== width)
+            fail(`body[${i}] table row ${j} must have ${width} cells, like the head`);
+          if (!(row as unknown[]).every(isNonEmptyString)) fail(`body[${i}] table row ${j} has an empty cell`);
+        }
+        break;
+      }
       default:
         fail(`body[${i}] has unknown type "${String(b?.type)}"`);
     }
@@ -125,6 +140,10 @@ export function postText(post: Pick<BlogPost, "title" | "description" | "body">)
   for (const b of post.body ?? []) {
     if ("text" in b) parts.push(b.text);
     if ("items" in b) parts.push(...b.items);
+    if (b.type === "table") {
+      if (b.caption) parts.push(b.caption);
+      parts.push(b.head.join(" | "), ...b.rows.map((r) => r.join(" | ")));
+    }
   }
   return parts.join("\n");
 }

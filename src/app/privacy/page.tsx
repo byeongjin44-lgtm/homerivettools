@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { Container } from "@/components/layout/Container";
+import { PlainEmail } from "@/components/PlainEmail";
 import { pageMetadata } from "@/lib/page-metadata";
 import { ADSENSE_CLIENT, SITE_NAME } from "@/lib/site-config";
 
@@ -14,7 +16,7 @@ export default function PrivacyPage() {
   return (
     <Container className="flex flex-1 flex-col gap-4 py-12 text-zinc-700 dark:text-zinc-300">
       <h1 className="text-2xl font-semibold text-zinc-900 dark:text-zinc-50">Privacy Policy</h1>
-      <p>Last updated: 2026-11-02</p>
+      <p>Last updated: 2026-12-18</p>
 
       <h2 className="mt-4 text-lg font-semibold text-zinc-900 dark:text-zinc-50">Calculator input</h2>
       <p>
@@ -103,7 +105,13 @@ export default function PrivacyPage() {
       </p>
 
       <h2 className="mt-4 text-lg font-semibold text-zinc-900 dark:text-zinc-50">Contact</h2>
-      <p>Questions about this policy can be sent via the Contact page.</p>
+      <p>
+        Questions about this policy can be sent to <PlainEmail /> or through the{" "}
+        <Link href="/contact" className={LINK}>
+          Contact page
+        </Link>
+        .
+      </p>
     </Container>
   );
 }

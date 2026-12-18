@@ -31,6 +31,13 @@ describe("validatePost", () => {
     ["empty list", { ...valid, body: [{ type: "ul", items: [] }] }, undefined],
     ["no sources", { ...valid, sources: [] }, undefined],
     ["http source", { ...valid, sources: [{ title: "x", url: "http://example.com" }] }, undefined],
+    ["table without head", { ...valid, body: [...valid.body, { type: "table", head: [], rows: [["a"]] }] }, undefined],
+    ["table without rows", { ...valid, body: [...valid.body, { type: "table", head: ["a"], rows: [] }] }, undefined],
+    ["table row too short", { ...valid, body: [...valid.body, { type: "table", head: ["a", "b"], rows: [["1"]] }] }, undefined],
+    ["table row too long", { ...valid, body: [...valid.body, { type: "table", head: ["a"], rows: [["1", "2"]] }] }, undefined],
+    ["table empty cell", { ...valid, body: [...valid.body, { type: "table", head: ["a", "b"], rows: [["1", " "]] }] }, undefined],
+    ["table number cell", { ...valid, body: [...valid.body, { type: "table", head: ["a"], rows: [[3]] }] }, undefined],
+    ["table empty caption", { ...valid, body: [...valid.body, { type: "table", caption: "", head: ["a"], rows: [["1"]] }] }, undefined],
   ])("rejects %s", (_name, data, slug) => {
     expect(() => validatePost(data, slug)).toThrow(/Invalid blog post/);
   });
@@ -58,6 +65,50 @@ describe("validatePost", () => {
   it("rejects invalid calculation input", () => {
     const post = { ...valid, calculations: [{ calculator: "paint-calculator", input: { coats: "many" } }] };
     expect(() => validatePost(post)).toThrow(/input is invalid/);
+  });
+});
+
+describe("table blocks", () => {
+  const table = {
+    type: "table",
+    caption: "Paint for common room sizes",
+    head: ["Room", "Gallons"],
+    rows: [
+      ["12 × 15 ft", "3"],
+      ["[10 × 10 ft](/paint-calculator)", "2"],
+    ],
+  };
+  const tableOnly = (t: object) => ({
+    ...valid,
+    body: [{ type: "p", text: "Check the coverage printed on the can." }, t],
+  });
+
+  it("accepts a valid table, with or without a caption", () => {
+    expect(validatePost(tableOnly(table)).body[1]).toEqual(table);
+    expect(() => validatePost(tableOnly({ type: "table", head: table.head, rows: table.rows }))).not.toThrow();
+  });
+
+  it("finds calculator numbers inside table cells", () => {
+    // The only "3" (gallons) in this post is in a table cell.
+    expect(() => validatePost(tableOnly(table))).not.toThrow();
+    const wrong = { ...table, rows: [["12 × 15 ft", "4"]] };
+    expect(() => validatePost(tableOnly(wrong))).toThrow(/does not appear/);
+  });
+
+  it("checks table text for forbidden topics", () => {
+    expect(() => validatePost(tableOnly({ ...table, head: ["Room", "Wiring"] }))).toThrow(/forbidden topic.*wiring/);
+    expect(() => validatePost(tableOnly({ ...table, caption: "Asbestos check" }))).toThrow(/forbidden topic.*asbestos/);
+    expect(() => validatePost(tableOnly({ ...table, rows: [["3", "near the circuit breaker"]] }))).toThrow(/circuit breaker/);
+  });
+
+  it("counts a manufacturer reminder inside a table", () => {
+    const post = {
+      ...valid,
+      body: [{ type: "table", head: ["Room", "Gallons"], rows: [["12 × 15 ft", "3 (see the product label)"]] }],
+    };
+    expect(() => validatePost(post)).not.toThrow();
+    const noNote = { ...post, body: [{ type: "table", head: ["Room", "Gallons"], rows: [["12 × 15 ft", "3"]] }] };
+    expect(() => validatePost(noNote)).toThrow(/manufacturer/);
   });
 });
 

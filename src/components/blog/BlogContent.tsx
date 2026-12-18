@@ -75,6 +75,44 @@ export function BlogContent({ body }: { body: BlogBlock[] }) {
                 {block.text}
               </pre>
             );
+          case "table":
+            return (
+              <div key={i} className="overflow-x-auto rounded-lg border border-zinc-200 dark:border-zinc-800">
+                <table className="w-full border-collapse text-left text-sm">
+                  {block.caption && (
+                    <caption className="border-b border-zinc-200 bg-zinc-50 px-4 py-2 text-left font-medium text-zinc-900 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-50">
+                      <Inline text={block.caption} />
+                    </caption>
+                  )}
+                  <thead className="bg-zinc-50 text-zinc-900 dark:bg-zinc-900 dark:text-zinc-50">
+                    <tr>
+                      {block.head.map((cell, j) => (
+                        <th key={j} scope="col" className="border-b border-zinc-200 px-4 py-2 font-semibold whitespace-nowrap dark:border-zinc-800">
+                          <Inline text={cell} />
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {block.rows.map((row, j) => (
+                      <tr key={j} className="border-b border-zinc-100 last:border-b-0 dark:border-zinc-800">
+                        {row.map((cell, k) =>
+                          k === 0 ? (
+                            <th key={k} scope="row" className="px-4 py-2 font-medium text-zinc-900 dark:text-zinc-50">
+                              <Inline text={cell} />
+                            </th>
+                          ) : (
+                            <td key={k} className="px-4 py-2">
+                              <Inline text={cell} />
+                            </td>
+                          ),
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            );
         }
       })}
     </div>

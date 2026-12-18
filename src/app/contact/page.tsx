@@ -1,6 +1,7 @@
 import { Container } from "@/components/layout/Container";
 import { pageMetadata } from "@/lib/page-metadata";
-import { CONTACT_EMAIL, SITE_NAME } from "@/lib/site-config";
+import { PlainEmail } from "@/components/PlainEmail";
+import { SITE_NAME } from "@/lib/site-config";
 
 export const metadata = pageMetadata({
   title: `Contact — ${SITE_NAME}`,
@@ -17,10 +18,7 @@ export default function ContactPage() {
         hear from you.
       </p>
       <p>
-        Email:{" "}
-        <a href={`mailto:${CONTACT_EMAIL}`} className="font-medium text-zinc-900 underline dark:text-zinc-50">
-          {CONTACT_EMAIL}
-        </a>
+        Email: <PlainEmail />
       </p>
     </Container>
   );

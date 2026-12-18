@@ -1,6 +1,10 @@
 export const SITE_NAME = "HomeRivet";
 export const SITE_URL = "https://homerivettools.com";
 export const CONTACT_EMAIL = "contact@homerivettools.com";
+/** The person who runs the site, shown on the About page. */
+export const OPERATOR_NAME = "B. Kim";
+/** Where the operator is based (country), shown on the About page. */
+export const OPERATOR_LOCATION = "South Korea";
 /**
  * Google AdSense publisher ID ("ca-pub-" + 16 digits), or null while the site runs no ads.
  * Same AdSense account as DevRivet. Setting it loads the AdSense script on every page (Auto ads +

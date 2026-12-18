@@ -1,4 +1,5 @@
 import { Container } from "@/components/layout/Container";
+import { PlainEmail } from "@/components/PlainEmail";
 import { pageMetadata } from "@/lib/page-metadata";
 import { SITE_NAME } from "@/lib/site-config";
 
@@ -12,7 +13,7 @@ export default function TermsPage() {
   return (
     <Container className="flex flex-1 flex-col gap-4 py-12 text-zinc-700 dark:text-zinc-300">
       <h1 className="text-2xl font-semibold text-zinc-900 dark:text-zinc-50">Terms of Use</h1>
-      <p>Last updated: 2026-11-02</p>
+      <p>Last updated: 2026-12-18</p>
       <p>
         {SITE_NAME} is provided free of charge, &quot;as is&quot;, without warranty of any kind. Calculator
         results and guides are estimates for planning purchases only. Products differ, so always check the
@@ -26,6 +27,9 @@ export default function TermsPage() {
       <p>
         We may update these terms or the tools offered on this site at any time. Continued use of the
         site after changes constitutes acceptance of the updated terms.
+      </p>
+      <p>
+        Questions about these terms can be sent to <PlainEmail />.
       </p>
     </Container>
   );
