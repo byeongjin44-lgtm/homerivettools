@@ -131,7 +131,7 @@
     },
     {
       "type": "p",
-      "text": "Apply the percentage to the area, not to the number of boxes. Adding 10 percent to a box count and then rounding can give a different and usually smaller answer."
+      "text": "Apply the percentage to the area, not to the number of boxes. Adding 10 percent to a box count that is already rounded up can make you buy more than you need: on the 10x12 floor it gives 13 boxes instead of 12."
     },
     {
       "type": "h2",
@@ -251,7 +251,7 @@
     },
     {
       "type": "h2",
-      "text": "Buy more when"
+      "text": "Where the extra tile goes"
     },
     {
       "type": "ul",

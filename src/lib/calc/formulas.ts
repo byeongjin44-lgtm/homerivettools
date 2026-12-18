@@ -110,7 +110,7 @@ export const flooring = boxedFloor;
 
 export type MulchInput = { lengthFt: number; widthFt: number; depthIn: number; bagCuFt: number };
 
-/** Mississippi State University Extension: 1 cubic yard covers 324 sq ft one inch deep. */
+/** 1 cubic yard = 27 cu ft = 324 sq ft one inch deep (Mulch Pros coverage chart: 1 cu yd ≈ 162 sq ft at 2 in., 108 sq ft at 3 in.). */
 export function mulch(i: MulchInput) {
   requirePositive("Length", i.lengthFt);
   requirePositive("Width", i.widthFt);

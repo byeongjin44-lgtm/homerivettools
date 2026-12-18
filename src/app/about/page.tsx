@@ -63,7 +63,7 @@ export default function AboutPage() {
           guides
         </Link>{" "}
         work through common project sizes, such as how much paint a 12 × 12 ft room needs or how many bags of
-        concrete a small pad takes, and explain the choices that change the answer.
+        concrete a 10 × 10 ft slab takes, and explain the choices that change the answer.
       </p>
 
       <h2 className={h2Class}>How the numbers are made</h2>
@@ -75,7 +75,7 @@ export default function AboutPage() {
         Department of Energy.
       </p>
       <p>
-        Each formula is pinned by worked examples that were calculated by hand and run as automated tests, so a
+        Each formula is pinned by worked examples from the approved formula table that run as automated tests, so a
         change that alters a result is caught before it reaches the site. The example on each calculator page and
         the tables of common sizes are computed from the same code when the site is built, rather than typed in.
       </p>

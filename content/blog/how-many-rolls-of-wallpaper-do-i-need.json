@@ -152,7 +152,7 @@
     {
       "type": "ul",
       "items": [
-        "Plain paper or a repeat under 6 inches: 312 divided by 25, rounded up, is 13 single rolls. Rolls come in pairs, so that is 7 double rolls.",
+        "Plain paper or a repeat of 6 inches or less: 312 divided by 25, rounded up, is 13 single rolls. Rolls come in pairs, so that is 7 double rolls.",
         "A 21 inch repeat: 312 divided by 18, rounded up, is 18 single rolls, which is 9 double rolls."
       ]
     },
@@ -202,7 +202,7 @@
     },
     {
       "type": "h2",
-      "text": "Buy more when"
+      "text": "When an extra roll pays off"
     },
     {
       "type": "ul",

@@ -119,7 +119,7 @@
     },
     {
       "type": "table",
-      "caption": "Approximate R-value per inch (UMD Extension) and the thickness each needs for R-38",
+      "caption": "Approximate R-value per inch (UMD Extension; the last row is this guide's example product) and the thickness each needs for R-38",
       "head": [
         "Material",
         "Approx. R per inch",
@@ -266,7 +266,7 @@
     },
     {
       "type": "h2",
-      "text": "Buy more when"
+      "text": "When to buy more bags"
     },
     {
       "type": "ul",

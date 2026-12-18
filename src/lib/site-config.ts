@@ -126,8 +126,8 @@ export const TOOLS: ToolDefinition[] = [
     related: ["gravel-calculator", "square-footage-calculator"],
     sources: [
       {
-        title: "Mississippi State University Extension: Calculate mulch, soil needs for plant beds",
-        url: "https://extension.msstate.edu/news/southern-gardening/1997/calculate-mulch-soil-needs-for-plant-beds",
+        title: "Mulch Pros: Material weight and coverage chart",
+        url: "https://mulchpros.com/material-weight-and-coverage/",
       },
     ],
   }),

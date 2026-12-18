@@ -87,7 +87,7 @@ export default function Home() {
         <p>
           Every calculator is a fixed formula written in code, with its constants taken from manufacturer data
           sheets and public agencies such as university extension services and the U.S. Department of Energy.
-          Hand-worked examples are run as automated tests, so a change that alters a result is caught before it
+          Fixed worked examples are run as automated tests, so a change that alters a result is caught before it
           reaches the site. The worked example and the table of common sizes on each page are computed from that
           same code, and every number in our guides is re-checked against it each time the site is built.
         </p>

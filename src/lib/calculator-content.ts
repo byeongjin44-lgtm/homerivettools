@@ -253,7 +253,7 @@ export const CALCULATOR_CONTENT: Record<string, CalculatorContent> = {
   "mulch-calculator": {
     howItWorks: [
       "Bed area = length × width.",
-      "Cubic yards = area × depth in inches ÷ 324. One cubic yard covers 324 sq ft one inch deep, as Mississippi State University Extension explains (27 cu ft × 12 = 324).",
+      "Cubic yards = area × depth in inches ÷ 324. One cubic yard covers 324 sq ft one inch deep, because 27 cu ft × 12 = 324; supplier coverage charts such as Mulch Pros list 1 cu yd at about 162 sq ft 2 in. deep and 108 sq ft 3 in. deep.",
       "Bags = cubic yards × 27 ÷ bag size in cubic feet, rounded up.",
     ],
     tips: [
